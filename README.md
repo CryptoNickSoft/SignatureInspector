@@ -6,7 +6,7 @@
 
 ## Возможности
 
-- **База из 810 сигнатур** — от PNG и PDF до RAW-форматов, баз данных, шрифтов, образов дисков, Android-разделов, прошивок Rockchip/Allwinner/Amlogic/Qualcomm и 3D-моделей.
+- **База из 828 сигнатур** — от PNG и PDF до RAW-форматов, баз данных, шрифтов, образов дисков, Android-разделов, прошивок Rockchip/Allwinner/Amlogic/Qualcomm, 3D-моделей и форматов по данным libmagic.
 - **Перетаскивание файла** в окно или выбор через диалог.
 - **Уточняющие проверки**: ZIP-контейнеры (DOCX, XLSX, PPTX, EPUB, APK, JAR), OLE2 (DOC, XLS, PPT, MSI), `ftyp` (MP4, MOV, HEIC, AVIF, CR3), RIFF (WAV, AVI, WebP), Matroska, MPEG-TS, PE32/PE32+ и текстовые форматы.
 - **Проверка расширения**: предупреждает, если содержимое не соответствует имени файла.
@@ -85,12 +85,13 @@ docs/                 скриншоты
 - [List of file signatures — Wikipedia](https://en.wikipedia.org/wiki/List_of_file_signatures)
 - [GCK's File Signatures Table — Gary Kessler](https://www.garykessler.net/library/file_sigs_GCK_latest.html)
 - [File Signature Database — SEARCH](https://filesig.search.org/)
+- [libmagic / file (BSD-2-Clause)](https://github.com/file/file) — заголовочные сигнатуры offset 0
 
 Описания форматов, категории и списки программ написаны для проекта; тексты источников не копировались. Сами сигнатуры — фактические данные (последовательности байт).
 
 ## Версия
 
-1.1.0
+1.1.1
 
 ## Лицензия
 
