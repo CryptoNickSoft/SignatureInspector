@@ -1,0 +1,54 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<TITLE>О программе</TITLE>
+<LINK rel="stylesheet" href="style.css">
+</HEAD>
+<BODY>
+<DIV class="hero">
+<IMG src="logo.png" width="48" height="48" align="left" hspace="12" alt="Иконка программы">
+<H1>О программе</H1>
+<P class="sub">Определитель формата файла · версия 1.0</P>
+</DIV>
+
+<H2>Назначение</H2>
+<P>Локальная утилита для Windows, которая определяет тип файла по сигнатуре и подсказывает,
+чем его открыть. Создана как инструмент повседневной работы: проверить скачанный файл,
+понять, что лежит в папке, убедиться, что расширение не обманывает.</P>
+
+<H2>Технологии</H2>
+<TABLE>
+<TR><TH>Параметр</TH><TH>Значение</TH></TR>
+<TR><TD>Платформа</TD><TD>Windows 10/11, 64-бит</TD></TR>
+<TR><TD>Интерфейс</TD><TD>Win32 API, GDI+</TD></TR>
+<TR><TD>Зависимости</TD><TD>Отсутствуют, статическая библиотека времени выполнения</TD></TR>
+<TR><TD>Сеть</TD><TD>Не используется</TD></TR>
+<TR><TD>Размер базы</TD><TD>787 сигнатур</TD></TR>
+</TABLE>
+
+<H2>Состав проекта</H2>
+<TABLE>
+<TR><TH>Файл</TH><TH>Назначение</TH></TR>
+<TR><TD><CODE>src\main.cpp</CODE></TD><TD>Интерфейс, чтение файла, движок сравнения и проверки</TD></TR>
+<TR><TD><CODE>src\signatures_db.h</CODE></TD><TD>Сгенерированная таблица сигнатур</TD></TR>
+<TR><TD><CODE>src\signatures.csv</CODE></TD><TD>Та же база для просмотра и правки</TD></TR>
+<TR><TD><CODE>src\app.ico</CODE>, <CODE>app.rc</CODE>, <CODE>app.manifest</CODE></TD><TD>Иконка, ресурсы, манифест</TD></TR>
+<TR><TD><CODE>src\build.bat</CODE></TD><TD>Сборка через MSVC</TD></TR>
+<TR><TD><CODE>src\research\curated.py</CODE></TD><TD>Выверенные записи с описаниями и программами</TD></TR>
+<TR><TD><CODE>src\research\build_db.py</CODE></TD><TD>Сборка базы из источников</TD></TR>
+<TR><TD><CODE>src\help\</CODE></TD><TD>Исходники этой справки</TD></TR>
+</TABLE>
+
+<H2>Сборка</H2>
+<P>Запустите <CODE>src\build.bat</CODE> — он вызывает MSVC и ресурсный компилятор.
+Готовый файл: <CODE>src\SignatureInspector.exe</CODE>.</P>
+
+<H2>Справка</H2>
+<P>Этот файл собран из HTML-страниц проекта с помощью компилятора HTML Help.
+Исходники лежат в <CODE>src\help</CODE>, сборка — <CODE>build_help.bat</CODE>.</P>
+
+<DIV class="note">Программа не собирает телеметрию, не требует установки и не оставляет
+следов в системе, кроме собственных файлов.</DIV>
+</BODY>
+</HTML>

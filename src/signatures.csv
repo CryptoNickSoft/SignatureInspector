@@ -1,0 +1,788 @@
+﻿hex;offset;extensions;name;openers;category;source
+89 50 4E 47 0D 0A 1A 0A;0;png;PNG-изображение;Просмотр фотографий Windows, Photoshop, GIMP, браузер;Изображения;curated
+FF D8 FF E0;0;jpg,jpeg,jfif;JPEG-изображение (JFIF);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+FF D8 FF E1;0;jpg,jpeg;JPEG-изображение с EXIF (фото с камеры);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+FF D8 FF DB;0;jpg,jpeg;JPEG-изображение (raw);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+FF D8 FF EE;0;jpg,jpeg;JPEG-изображение (Adobe);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+FF D8 FF;0;jpg,jpeg;JPEG-изображение;Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+47 49 46 38 37 61;0;gif;GIF-изображение (87a);Браузер, Просмотр фотографий Windows;Изображения;curated
+47 49 46 38 39 61;0;gif;GIF-изображение (89a);Браузер, Просмотр фотографий Windows;Изображения;curated
+42 4D;0;bmp,dib;BMP-изображение (Windows Bitmap);Просмотр фотографий Windows, Paint;Изображения;curated
+49 49 2A 00 10 00 00 00 43 52;0;cr2;Фотоаппаратный RAW Canon (CR2);Adobe Lightroom, Canon DPP, darktable;Изображения;curated
+49 49 2A 00;0;tif,tiff;TIFF-изображение (little-endian);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+4D 4D 00 2A;0;tif,tiff;TIFF-изображение (big-endian);Просмотр фотографий Windows, Photoshop, GIMP;Изображения;curated
+49 49 2B 00;0;tif,tiff;BigTIFF-изображение (little-endian);Photoshop, GIMP, GDAL;Изображения;curated
+4D 4D 00 2B;0;tif,tiff;BigTIFF-изображение (big-endian);Photoshop, GIMP, GDAL;Изображения;curated
+49 49 BC 01;0;jxr,wdp,hdp;JPEG XR-изображение;Просмотр фотографий Windows, XnView;Изображения;curated
+38 42 50 53;0;psd;Документ Adobe Photoshop (PSD);Adobe Photoshop, GIMP, Krita;Изображения;curated
+00 00 01 00;0;ico;Значок Windows (ICO);Проводник Windows, Paint;Изображения;curated
+00 00 02 00;0;cur;Курсор Windows (CUR);Настройки курсоров Windows;Изображения;curated
+69 63 6E 73;0;icns;Значок Apple (ICNS);macOS, XnView;Изображения;curated
+76 2F 31 01;0;exr;Изображение OpenEXR (HDR);Photoshop, GIMP, Krita, Blender;Изображения;curated
+42 50 47 FB;0;bpg;Изображение BPG (Better Portable Graphics);XnView MP, bpgview;Изображения;curated
+71 6F 69 66;0;qoi;Изображение QOI (Quite OK Image);qoiview, GIMP;Изображения;curated
+46 4C 49 46;0;flif;Изображение FLIF (Free Lossless Image Format);flif, XnView MP;Изображения;curated
+FF 0A;0;jxl;Изображение JPEG XL (поток);Просмотр фотографий (с расширением), GIMP, браузер;Изображения;curated
+00 00 00 0C 4A 58 4C 20 0D 0A 87 0A;0;jxl;Изображение JPEG XL (контейнер);Просмотр фотографий (с расширением), GIMP;Изображения;curated
+00 00 00 0C 6A 50 20 20 0D 0A 87 0A;0;jp2,jpx,j2k,jpf,jpm;Изображение JPEG 2000;Photoshop, GIMP, XnView;Изображения;curated
+FF 4F FF 51;0;j2k,j2c;Изображение JPEG 2000 (кодек-поток);Photoshop, GIMP, XnView;Изображения;curated
+44 44 53 20;0;dds;Текстура DirectDraw Surface (DDS);Photoshop (плагин), GIMP, XnView;Изображения;curated
+AB 4B 54 58 20 31 31 BB 0D 0A 1A 0A;0;ktx;Текстура KTX 1;KTX Tools, Blender, движки;Изображения;curated
+AB 4B 54 58 20 32 30 BB 0D 0A 1A 0A;0;ktx2;Текстура KTX 2;KTX Tools, Blender, движки;Изображения;curated
+59 A6 6A 95;0;ras;Растровое изображение Sun Raster;GIMP, XnView, ImageMagick;Изображения;curated
+0A ?? 01;0;pcx;Изображение PCX (ZSoft Paintbrush);GIMP, XnView, IrfanView;Изображения;curated
+41 54 26 54 46 4F 52 4D ?? ?? ?? ?? 44 4A 56 55;0;djvu,djv;Документ DjVu;WinDjView, SumatraPDF, браузер (плагин);Изображения;curated
+41 54 26 54 46 4F 52 4D ?? ?? ?? ?? 44 4A 56 4D;0;djvu,djv;Документ DjVu (многостраничный);WinDjView, SumatraPDF, браузер (плагин);Изображения;curated
+80 2A 5F D7;0;cin;Изображение Kodak Cineon;Photoshop, Nuke, ImageMagick;Изображения;curated
+53 44 50 58;0;dpx;Изображение SMPTE DPX (big-endian);Nuke, DaVinci Resolve, ImageMagick;Изображения;curated
+58 50 44 53;0;dpx;Изображение SMPTE DPX (little-endian);Nuke, DaVinci Resolve, ImageMagick;Изображения;curated
+D7 CD C6 9A;0;wmf;Метафайл Windows (WMF, placeable);Просмотр фотографий Windows, Word, LibreOffice;Изображения;curated
+01 00 09 00 00 03;0;wmf;Метафайл Windows (WMF);Просмотр фотографий Windows, Word, LibreOffice;Изображения;curated
+20 45 4D 46;40;emf;Расширенный метафайл Windows (EMF);Просмотр фотографий Windows, Word, LibreOffice;Изображения;curated
+50 36;0;ppm;Изображение Netpbm (PPM, P6);GIMP, IrfanView, XnView;Изображения;curated
+49 44 33;0;mp3;Аудио MP3 с тегом ID3v2;Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
+FF FB;0;mp3;Аудио MP3 (MPEG-1 Layer III);Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
+FF F3;0;mp3;Аудио MP3 (MPEG-2 Layer III);Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
+FF F2;0;mp3;Аудио MP3 (MPEG-2.5 Layer III);Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
+66 4C 61 43;0;flac;Аудио FLAC (без потерь);VLC, foobar2000, AIMP;Аудио;curated
+4F 67 67 53;0;ogg,oga,ogv,opus;Медиаконтейнер Ogg;VLC, foobar2000, браузер;Аудио;curated
+52 49 46 46;0;wav,avi,webp;Контейнер RIFF (WAV/AVI/WebP);VLC, Проигрыватель Windows Media, браузер;Аудио;curated
+46 4F 52 4D;0;aiff,aif,8svx,ilbm;Контейнер IFF (AIFF/ILBM);VLC, Audacity, XnView;Аудио;curated
+4D 54 68 64;0;mid,midi;MIDI-файл (Standard MIDI);Проигрыватель Windows Media, VLC, MuseScore;Аудио;curated
+2E 73 6E 64;0;au,snd;Аудио NeXT/Sun (µ-law);VLC, Audacity, ffmpeg;Аудио;curated
+23 21 41 4D 52;0;amr;Аудио AMR (речь GSM);VLC, Audacity, ffmpeg;Аудио;curated
+23 21 53 49 4C 4B 0A;0;sil;Аудио SILK (Skype);VLC, ffmpeg;Аудио;curated
+4D 41 43 20;0;ape;Аудио Monkey's Audio (APE);foobar2000, AIMP, VLC;Аудио;curated
+77 76 70 6B;0;wv;Аудио WavPack;foobar2000, VLC, AIMP;Аудио;curated
+4D 50 43 4B;0;mpc;Аудио Musepack;foobar2000, AIMP;Аудио;curated
+54 54 41 31;0;tta;Аудио TTA (True Audio);foobar2000, VLC;Аудио;curated
+44 53 44 20;0;dsf;Аудио DSD (DSF);foobar2000, Audirvana, VLC;Аудио;curated
+46 52 4D 38;0;dff;Аудио DSD (DFF);foobar2000, VLC;Аудио;curated
+1A 45 DF A3;0;mkv,mka,mks,webm;Медиаконтейнер Matroska / WebM;VLC, mpv, MPC-HC;Видео;curated
+00 00 01 BA;0;mpg,mpeg,vob;Видео MPEG-2 Program Stream;VLC, Проигрыватель Windows Media;Видео;curated
+00 00 01 B3;0;mpg,mpeg;Видео MPEG-1/2 (поток);VLC, Проигрыватель Windows Media;Видео;curated
+46 4C 56 01;0;flv;Видео Flash Video (FLV);VLC, mpv, ffmpeg;Видео;curated
+2E 52 4D 46;0;rm,rmvb;Видео RealMedia;VLC, RealPlayer;Видео;curated
+30 26 B2 75 8E 66 CF 11 A6 D9 00 AA 00 62 CE 6C;0;asf,wma,wmv;Медиафайл Windows Media (ASF/WMA/WMV);Проигрыватель Windows Media, VLC;Видео;curated
+00 00 00 18 66 74 79 70;0;mp4,m4v,mov;Видеоформат ISO Base Media (MP4/MOV);VLC, Проигрыватель Windows Media, QuickTime;Видео;curated
+66 74 79 70 6D 70 34 32;4;mp4,m4v;Видео MP4 (brand mp42);VLC, Проигрыватель Windows Media;Видео;curated
+66 74 79 70 69 73 6F 6D;4;mp4;Видео MP4 (brand isom);VLC, Проигрыватель Windows Media;Видео;curated
+66 74 79 70 71 74 20 20;4;mov;Видео QuickTime (MOV);QuickTime, VLC;Видео;curated
+66 74 79 70 4D 34 41 20;4;m4a;Аудио MPEG-4 (M4A);Проигрыватель Windows Media, VLC, iTunes;Аудио;curated
+66 74 79 70 68 65 69 63;4;heic,heif;Изображение HEIC (HEIF);Просмотр фотографий Windows (HEIF), Photoshop;Изображения;curated
+66 74 79 70 6D 69 66 31;4;heif;Изображение HEIF;Просмотр фотографий Windows (HEIF), Photoshop;Изображения;curated
+66 74 79 70 61 76 69 66;4;avif;Изображение AVIF;Браузер, Просмотр фотографий (AVIF), GIMP;Изображения;curated
+66 74 79 70 63 72 78 20;4;cr3;Фотоаппаратный RAW Canon (CR3);Adobe Lightroom, Canon DPP, darktable;Изображения;curated
+66 74 79 70 33 67 70;4;3gp,3g2;Видео 3GPP (3GP);VLC, Проигрыватель Windows Media;Видео;curated
+4D 4C 56 49;0;mlv;Видео Magic Lantern (MLV);mlvfs, ffmpeg;Видео;curated
+25 50 44 46 2D;0;pdf;PDF-документ;Adobe Acrobat Reader, браузер, SumatraPDF;Документы;curated
+D0 CF 11 E0 A1 B1 1A E1;0;doc,xls,ppt,msi,msg,vsd,mdb;Контейнер OLE2 (документы Microsoft Office до 2007, MSI, MSG);Microsoft Office, LibreOffice, 7-Zip (просмотр);Документы;curated
+7B 5C 72 74 66 31;0;rtf;Документ RTF (Rich Text Format);WordPad, Microsoft Word, LibreOffice;Документы;curated
+49 54 53 46 03 00 00 00 60 00 00 00;0;chm;Справка Windows (CHM);hh.exe (Проводник), SumatraPDF;Документы;curated
+3F 5F 03 00;0;hlp;Справка Windows 3.x/95/98 (HLP);WinHelp (средство просмотра справки);Документы;curated
+3C 3F 78 6D 6C;0;xml,svg,xhtml;Документ XML;Браузер, текстовый редактор, Excel;Документы;curated
+3C 21 44 4F 43 54 59 50 45 20 68 74 6D 6C;0;html,htm;Веб-страница HTML;Браузер, редактор кода;Документы;curated
+3C 68 74 6D 6C;0;html,htm;Веб-страница HTML;Браузер, редактор кода;Документы;curated
+3C 48 54 4D 4C;0;html,htm;Веб-страница HTML;Браузер, редактор кода;Документы;curated
+5B 49 6E 74 65 72 6E 65 74 53 68 6F 72 74 63 75 74 5D;0;url;Интернет-ярлык Windows;Браузер, Проводник Windows;Документы;curated
+57 69 6E 64 6F 77 73 20 52 65 67 69 73 74 72 79 20 45 64 69 74 6F 72 20 56 65 72 73 69 6F 6E 20 35 2E 30 30;0;reg;Файл реестра Windows (REGEDIT5);Редактор реестра (regedit);Система;curated
+52 45 47 45 44 49 54 34;0;reg;Файл реестра Windows (REGEDIT4);Редактор реестра (regedit);Система;curated
+4D 69 6D 65 2D 56 65 72 73 69 6F 6E 3A;0;eml;Письмо электронной почты (EML);Почтовый клиент, браузер;Документы;curated
+25 21 50 53;0;ps,eps;Документ PostScript;Ghostscript, Adobe Acrobat, SumatraPDF;Документы;curated
+30 20 48 45 41 44;0;ged;Генеалогический файл GEDCOM;Genealogy (Gramps, MyHeritage);Документы;curated
+50 4B 03 04;0;zip,docx,xlsx,pptx,odt,epub,jar,apk;ZIP-архив (или формат на его основе);Проводник Windows, 7-Zip, WinRAR;Архивы;curated
+50 4B 05 06;0;zip;Пустой ZIP-архив;7-Zip, WinRAR, Проводник Windows;Архивы;curated
+50 4B 07 08;0;zip;Многотомный ZIP-архив (spanned);7-Zip, WinRAR;Архивы;curated
+52 61 72 21 1A 07 00;0;rar;RAR-архив (1.5 – 4.x);7-Zip, WinRAR;Архивы;curated
+52 61 72 21 1A 07 01 00;0;rar;RAR-архив (5.x);WinRAR, 7-Zip;Архивы;curated
+37 7A BC AF 27 1C;0;7z;Архив 7-Zip;7-Zip, WinRAR;Архивы;curated
+1F 8B 08;0;gz,tgz;Сжатие GZIP (часто tar.gz);7-Zip, WinRAR, gzip;Архивы;curated
+42 5A 68;0;bz2,tbz2;Сжатие bzip2;7-Zip, WinRAR;Архивы;curated
+FD 37 7A 58 5A 00;0;xz,txz;Сжатие XZ (LZMA2);7-Zip, WinRAR, xz;Архивы;curated
+28 B5 2F FD;0;zst,zstd;Сжатие Zstandard;7-Zip (19+), zstd;Архивы;curated
+04 22 4D 18;0;lz4;Сжатие LZ4 (frame);7-Zip, lz4;Архивы;curated
+5D 00 00 80;0;lzma;Сжатие LZMA (alone);7-Zip, xz;Архивы;curated
+4C 5A 49 50;0;lz;Сжатие lzip;7-Zip, lzip;Архивы;curated
+4D 53 43 46;0;cab;Архив Microsoft Cabinet (CAB);Проводник Windows, 7-Zip;Архивы;curated
+21 3C 61 72 63 68 3E 0A;0;deb,a,lib;Архив ar (пакет Debian, статическая библиотека);7-Zip, dpkg;Архивы;curated
+75 73 74 61 72 00;257;tar;Архив TAR;7-Zip, WinRAR, tar;Архивы;curated
+75 73 74 61 72 20 20 00;257;tar;Архив TAR (GNU);7-Zip, WinRAR, tar;Архивы;curated
+1F 9D;0;z;Сжатие compress (LZW);7-Zip, gzip;Архивы;curated
+1F A0;0;lzh;Сжатие LZH (LHA);7-Zip, WinRAR;Архивы;curated
+2D 6C 68;2;lzh;Архив LHA;7-Zip, WinRAR;Архивы;curated
+30 37 30 37 30 31;0;cpio;Архив cpio (new ASCII);7-Zip, cpio;Архивы;curated
+30 37 30 37 30 32;0;cpio;Архив cpio (crc);7-Zip, cpio;Архивы;curated
+30 37 30 37 30 37;0;cpio;Архив cpio (old ASCII);7-Zip, cpio;Архивы;curated
+C7 71;0;cpio;Архив cpio (бинарный);7-Zip, cpio;Архивы;curated
+78 9C;0;zlib;Поток zlib (Deflate);7-Zip, программы, работающие с zlib;Архивы;curated
+78 DA;0;zlib;Поток zlib (Deflate, максимальное сжатие);7-Zip, программы, работающие с zlib;Архивы;curated
+53 5A 44 44 88 F0 27 33;0;szdd;Сжатый файл Microsoft (SZDD, Quantum);expand.exe, 7-Zip;Архивы;curated
+4D 53 57 49 4D 00 00 00;0;wim;Образ Windows Imaging (WIM);7-Zip, DISM;Образы дисков;curated
+1A 0B;0;pak;Архив PAK (Quake);Игры на движке Quake, 7-Zip;Архивы;curated
+4D 5A;0;exe,dll,sys,scr,cpl,ocx,efi;Исполняемый файл Windows (MZ/PE);Запуск в Windows, анализ — PE-bear, CFF Explorer;Исполняемые;curated
+7F 45 4C 46;0;elf,so,o,bin;Исполняемый файл Linux/Unix (ELF);Linux, анализ — readelf, objdump;Исполняемые;curated
+CA FE BA BE;0;class,jar;Java-класс или универсальный бинарник Mach-O;Java, javap, JD-GUI;Исполняемые;curated
+CE FA ED FE;0;macho,dylib;Исполняемый файл macOS (Mach-O 32, LE);macOS, otool, Hopper;Исполняемые;curated
+CF FA ED FE;0;macho,dylib;Исполняемый файл macOS (Mach-O 64, LE);macOS, otool, Hopper;Исполняемые;curated
+FE ED FA CE;0;macho;Исполняемый файл macOS (Mach-O 32, BE);macOS, otool;Исполняемые;curated
+FE ED FA CF;0;macho;Исполняемый файл macOS (Mach-O 64, BE);macOS, otool;Исполняемые;curated
+00 61 73 6D;0;wasm;Модуль WebAssembly;Браузер, Node.js, wasmtime;Исполняемые;curated
+64 65 78 0A 30 33 35 00;0;dex;Байткод Dalvik (Android);Android, jadx, apktool;Исполняемые;curated
+4C 00 00 00 01 14 02 00;0;lnk;Ярлык Windows (Shell Link);Проводник Windows;Система;curated
+42 0D 0D 0A;0;pyc;Байткод Python 3.7+;Python, uncompyle6;Код;curated
+AC ED 00 05;0;ser;Сериализованный объект Java;Java (ObjectInputStream);Данные;curated
+42 43 C0 DE;0;bc;Биткод LLVM;clang/LLVM (llvm-dis);Код;curated
+4C 01;0;obj;Объектный файл COFF (x86);Компоновщик, dumpbin;Код;curated
+23 21;0;sh,py,pl,rb;Скрипт с shebang (Unix);Соответствующий интерпретатор;Код;curated
+3C 3F 70 68 70;0;php;PHP-скрипт;Веб-сервер с PHP, редактор кода;Код;curated
+53 51 4C 69 74 65 20 66 6F 72 6D 61 74 20 33 00;0;sqlite,db,sqlite3,gpkg;База данных SQLite 3;DB Browser for SQLite, DBeaver;Базы данных;curated
+00 01 00 00 53 74 61 6E 64 61 72 64 20 4A 65 74 20 44 42;0;mdb;База данных Microsoft Access (Jet);Microsoft Access;Базы данных;curated
+00 01 00 00 53 74 61 6E 64 61 72 64 20 41 43 45 20 44 42;0;accdb;База данных Microsoft Access (ACCDB);Microsoft Access;Базы данных;curated
+21 42 44 4E;0;pst,ost,pab;Хранилище Microsoft Outlook (PST/OST);Microsoft Outlook;Базы данных;curated
+1A 00 00 04 00 00;0;nsf;База данных Lotus Notes;HCL Notes;Базы данных;curated
+30 00 00 00 4C 66 4C 65;0;evt;Журнал событий Windows (EVT);Просмотр событий Windows;Система;curated
+45 6C 66 46 69 6C 65 00;0;evtx;Журнал событий Windows (EVTX);Просмотр событий Windows;Система;curated
+50 41 52 31;0;parquet;Таблица Apache Parquet;DuckDB, Spark, parquet-tools;Базы данных;curated
+41 52 52 4F 57 31;0;arrow,feather;Таблица Apache Arrow;DuckDB, pyarrow, Spark;Базы данных;curated
+4F 52 43;0;orc;Таблица Apache ORC;DuckDB, Hive, Spark;Базы данных;curated
+4F 62 6A 01;0;avro;Данные Apache Avro;DuckDB, Spark, avro-tools;Базы данных;curated
+52 45 44 49 53;0;rdb;Дамп базы Redis;Redis;Базы данных;curated
+89 48 44 46 0D 0A 1A 0A;0;h5,hdf5;Данные HDF5;HDFView, h5py, MATLAB;Данные;curated
+0E 03 13 01;0;hdf,h4;Данные HDF4;HDFView, GDAL;Данные;curated
+43 44 46 01;0;nc;Данные NetCDF (CDF-1);Panoply, GDAL, xarray;Данные;curated
+43 44 46 02;0;nc;Данные NetCDF (CDF-2);Panoply, GDAL, xarray;Данные;curated
+47 52 49 42;0;grib,grb;Метеоданные GRIB;Panoply, wgrib2, GDAL;Данные;curated
+53 49 4D 50 4C 45 20 20;0;fits;Астрономические данные FITS;ds9, AstroImageJ, fv;Данные;curated
+93 4E 55 4D 50 59;0;npy;Массив NumPy;Python (numpy);Данные;curated
+4D 41 54 4C 41 42 20 35 2E 30;0;mat;Данные MATLAB (v5);MATLAB, GNU Octave, scipy.io;Данные;curated
+00 00 27 0A;0;shp;Геоданные ESRI Shapefile;QGIS, ArcGIS;Данные;curated
+24 46 4C 32 40 28 23 29;0;sav;Данные SPSS;SPSS, PSPP;Данные;curated
+50 57 53 33;0;psafe3;База паролей Password Gorilla;Password Gorilla;Базы данных;curated
+00 01 00 00 00;0;ttf;Шрифт TrueType (TTF);Просмотр шрифтов Windows;Шрифты;curated
+4F 54 54 4F;0;otf;Шрифт OpenType (OTF);Просмотр шрифтов Windows;Шрифты;curated
+74 74 63 66;0;ttc;Коллекция шрифтов TrueType (TTC);Просмотр шрифтов Windows;Шрифты;curated
+74 72 75 65;0;ttf;Шрифт TrueType (Mac);Просмотр шрифтов Windows;Шрифты;curated
+74 79 70 31;0;dfont;Шрифт Type 1 (Mac dfont);FontForge;Шрифты;curated
+77 4F 46 46;0;woff;Веб-шрифт WOFF;Браузер;Шрифты;curated
+77 4F 46 32;0;woff2;Веб-шрифт WOFF2;Браузер;Шрифты;curated
+80 01;0;pfb;Шрифт Type 1 (PFB);FontForge, Adobe Type Manager;Шрифты;curated
+25 21 50 53 2D 41 64 6F 62 65 46 6F 6E 74;0;pfa;Шрифт Type 1 (PFA);FontForge;Шрифты;curated
+4C 50;34;eot;Встраиваемый шрифт EOT (Internet Explorer);Internet Explorer, конвертеры шрифтов;Шрифты;curated
+43 44 30 30 31;32769;iso;Образ CD/DVD ISO 9660;Проводник Windows (подключить), 7-Zip, UltraISO;Образы дисков;curated
+6B 6F 6C 79;-512;dmg;Образ Apple Disk Image (DMG);macOS, 7-Zip;Образы дисков;curated
+4B 44 4D;0;vmdk;Виртуальный диск VMware (VMDK);VMware, VirtualBox;Образы дисков;curated
+23 20 44 69 73 6B 20 44 65 73 63 72 69 70 74 6F;0;vmdk;Описание виртуального диска VMware (VMDK, split);VMware, VirtualBox;Образы дисков;curated
+51 46 49 FB;0;qcow,qcow2;Виртуальный диск QEMU (QCOW);QEMU, virt-manager;Образы дисков;curated
+76 68 64 78 66 69 6C 65;0;vhdx;Виртуальный диск Hyper-V (VHDX);Проводник Windows (подключить), Hyper-V;Образы дисков;curated
+63 6F 6E 65 63 74 69 78;-512;vhd;Виртуальный диск VHD;Проводник Windows (подключить), VirtualBox;Образы дисков;curated
+45 56 46 09 0D 0A FF 00;0;e01,ex01;Криминалистический образ (EWF/E01);FTK Imager, EnCase, Autopsy;Образы дисков;curated
+45 52 02 00 00 00;0;toast;Образ диска Roxio Toast;Roxio Toast, 7-Zip;Образы дисков;curated
+2D 46 56 45 2D 46 53 2D;3;bitlocker;Зашифрованный том BitLocker;Windows (BitLocker), утилиты восстановления;Образы дисков;curated
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 43 45 52 54 49 46 49 43 41 54 45 2D 2D 2D 2D 2D;0;crt,pem,cer;Сертификат X.509 в PEM-кодировке;Windows (просмотр сертификата), OpenSSL;Сертификаты;curated
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 50 52 49 56 41 54 45 20 4B 45 59 2D 2D 2D 2D 2D;0;key,pem;Закрытый ключ PKCS#8 (PEM);OpenSSL, почтовые клиенты;Сертификаты;curated
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 52 53 41 20 50 52 49 56 41 54 45 20 4B 45 59 2D 2D 2D 2D 2D;0;key,pem;Закрытый ключ RSA (PKCS#1, PEM);OpenSSL, PuTTYgen;Сертификаты;curated
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 4F 50 45 4E 53 53 48 20 50 52 49 56 41 54 45 20 4B 45 59 2D 2D 2D 2D 2D;0;key,pem;Закрытый ключ OpenSSH;ssh, PuTTY;Сертификаты;curated
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 50 47 50;0;asc,pgp;Сообщение или ключ PGP (ASCII armor);GnuPG, Kleopatra;Сертификаты;curated
+6F 70 65 6E 73 73 68 2D 6B 65 79 2D 76 31 00;0;key;Закрытый ключ OpenSSH (новый формат);ssh, PuTTYgen;Сертификаты;curated
+50 75 54 54 59 2D 55 73 65 72 2D 4B 65 79 2D 46 69 6C 65 2D 32 3A;0;ppk;Закрытый ключ PuTTY (v2);PuTTY, PuTTYgen;Сертификаты;curated
+50 75 54 54 59 2D 55 73 65 72 2D 4B 65 79 2D 46 69 6C 65 2D 33 3A;0;ppk;Закрытый ключ PuTTY (v3);PuTTY, PuTTYgen;Сертификаты;curated
+FE ED FE ED;0;jks;Хранилище ключей Java (JKS);Java keytool;Сертификаты;curated
+03 D9 A2 9A 67 FB 4B B5;0;kdbx;База паролей KeePass (KDBX);KeePass, KeePassXC;Сертификаты;curated
+4C 55 4B 53 BA BE;0;luks;Зашифрованный том LUKS;cryptsetup (Linux);Сертификаты;curated
+EF BB BF;0;txt;Текст в UTF-8 (с BOM);Блокнот, любой текстовый редактор;Текст;curated
+FF FE 00 00;0;txt;Текст в UTF-32 LE (с BOM);Блокнот, редактор кода;Текст;curated
+00 00 FE FF;0;txt;Текст в UTF-32 BE (с BOM);Блокнот, редактор кода;Текст;curated
+FF FE;0;txt;Текст в UTF-16 LE (с BOM);Блокнот, редактор кода;Текст;curated
+FE FF;0;txt;Текст в UTF-16 BE (с BOM);Блокнот, редактор кода;Текст;curated
+41 4E 44 52 4F 49 44 21;0;img;Образ загрузчика Android (boot.img);fastboot, Android Image Kitchen;Система;curated
+47 53 52 2D 31 35 34 31;0;g64;Образ дискеты Commodore 64 (G64);эмуляторы C64 (VICE);Игры;curated
+4E 45 53 1A;0;nes;ROM игровой приставки NES;эмуляторы NES (FCEUX, Mesen);Игры;curated
+49 57 41 44;0;wad;Игровой архив WAD (Doom);GZDoom, Chocolate Doom;Игры;curated
+43 57 53;0;swf;Flash-ролик (сжатый);Ruffle, Flash Player Projector;Прочее;curated
+46 57 53;0;swf;Flash-ролик (несжатый);Ruffle, Flash Player Projector;Прочее;curated
+54 44 46 24;0;tdf;Файл Telegram Desktop;Telegram Desktop;Прочее;curated
+54 44 45 46;0;tdef;Зашифрованный файл Telegram Desktop;Telegram Desktop;Прочее;curated
+41 43 31 30;0;dwg;Чертёж AutoCAD (DWG);AutoCAD, DWG TrueView, LibreCAD;Прочее;curated
+30 0D 0A 53 45 43 54 49 4F 4E;0;dxf;Чертёж AutoCAD (DXF, ASCII);AutoCAD, LibreCAD, Inkscape;Прочее;curated
+30 0A 53 45 43 54 49 4F 4E;0;dxf;Чертёж AutoCAD (DXF, ASCII);AutoCAD, LibreCAD, Inkscape;Прочее;curated
+66 74 79 70;4;mp4,mov,m4a,heic;Медиаконтейнер ISO Base Media (MP4/MOV/HEIF);VLC, Проигрыватель Windows Media;Видео;curated
+67 6C 54 46;0;glb,gltf;3D-модель glTF (бинарная);Blender, Windows 3D Viewer, three.js;3D;curated
+4B 61 79 64 61 72 61 20 46 42 58 20 42 69 6E 61 72 79;0;fbx;3D-модель Autodesk FBX (бинарная);Blender, Autodesk FBX Review, Maya;3D;curated
+42 4C 45 4E 44 45 52;0;blend;Проект Blender;Blender;3D;curated
+70 6C 79;0;ply;3D-модель PLY (Polygon File Format);Blender, MeshLab;3D;curated
+49 53 4F 2D 31 30 33 30 33 2D 32 31;0;step,stp;3D-модель STEP (ISO 10303);FreeCAD, SolidWorks, Fusion 360;3D;curated
+53 6B 65 74 63 68 55 70 20 4D 6F 64 65 6C;0;skp;3D-модель SketchUp;SketchUp, Trimble;3D;curated
+02 00 5A 57 52 54 00 00 00 00 00 00 00 00 00 00;0;cwk;Claris Works word processing doc;;Прочее;wiki_sigs.json
+00 00 1A 00 00 10 04 00 00 00 00 00;0;wk3;Lotus 1-2-3 spreadsheet (v3) file;;Прочее;wiki_sigs.json
+00 00 1A 00 02 10 04 00 00 00 00 00;0;wk4,wk5;Lotus 1-2-3 spreadsheet (v4, v5) file;;Прочее;wiki_sigs.json
+00 00 1A 00 05 10 04;0;;123;;Прочее;wiki_sigs.json
+00 00 03 F3;0;;Amiga Hunk executable file;;Прочее;wiki_sigs.json
+00 00 49 49 58 50 52;0;qxd;Quark Express document;;Прочее;wiki_sigs.json
+00 00 4D 4D 58 50 52;0;qxd;Quark Express document;;Прочее;wiki_sigs.json
+D4 C3 B2 A1;0;pcap;Libpcap File Format;;Прочее;wiki_sigs.json
+A1 B2 C3 D4;0;pcap;Libpcap File Format (nanosecond-resolution);;Прочее;wiki_sigs.json
+4D 3C B2 A1;0;pcap;Libpcap File Format (nanosecond-resolution);;Прочее;wiki_sigs.json
+A1 B2 3C 4D;0;pcapng;PCAP Next Generation Dump File Format;;Прочее;wiki_sigs.json
+0A 0D 0D 0A;0;pcapng;PCAP Next Generation Dump File Format;;Прочее;wiki_sigs.json
+ED AB EE DB;0;rpm;RedHat Package Manager (RPM) package;;Архивы;wiki_sigs.json
+53 50 30 31;0;bin;Amazon Kindle Update Package;;Прочее;wiki_sigs.json
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00;11;pdb;PalmPilot Database/Document File;;Прочее;wiki_sigs.json
+BE BA FE CA;0;dba;Palm Desktop Calendar Archive;;Прочее;wiki_sigs.json
+00 01 42 44;0;dba;Palm Desktop To Do Archive;;Прочее;wiki_sigs.json
+00 01 44 54;0;tda;Palm Desktop Calendar Archive;;Прочее;wiki_sigs.json
+00 01 00 00;0;;Palm Desktop Data File (Access format);;Прочее;wiki_sigs.json
+2D 6C 68 30 2D;2;lzh;Lempel Ziv Huffman archive file Method 0 (No compression);;Прочее;wiki_sigs.json
+2D 6C 68 35 2D;2;lzh;Lempel Ziv Huffman archive file Method 5 (8 KiB sliding window);;Прочее;wiki_sigs.json
+42 41 43 4B 4D 49 4B 45 44 49 53 4B;0;bac;AmiBack Amiga Backup data file;;Прочее;wiki_sigs.json
+49 4E 44 58;0;idx;AmiBack Amiga Backup index file;;Прочее;wiki_sigs.json
+62 70 6C 69 73 74;0;plist;Binary Property List file;;Прочее;wiki_sigs.json
+42 5A 33 76 31;0;bz3;Compressed file using the Bzip3 algorithm;;Прочее;wiki_sigs.json
+66 74 79 70 63 72 78 43 52;0;cr3;Canon RAW Format Version 2 Canon's RAW format is based on TIFF.;;Прочее;wiki_sigs.json
+52 4E 43 01;0;;Compressed file using Rob Northen Compression (version 1 and 2) algorithm;;Прочее;wiki_sigs.json
+52 4E 43 02;0;;Compressed file using Rob Northen Compression (version 1 and 2) algorithm;;Прочее;wiki_sigs.json
+4E 55 52 55 49 4D 47;0;nui,nup;nuru ASCII/ANSI image and palette files;;Прочее;wiki_sigs.json
+4E 55 52 55 50 41 4C;0;nui,nup;nuru ASCII/ANSI image and palette files;;Прочее;wiki_sigs.json
+FF D8 FF E0 00 10 4A 46 49 46 00 01;0;jpg;JPEG raw or in the JFIF or Exif file format;Просмотр фотографий Windows, Photoshop;Изображения;wiki_sigs.json
+FF D8 FF E1 ?? ?? 45 78 69 66 00 00;0;jpg;JPEG raw or in the JFIF or Exif file format;Просмотр фотографий Windows, Photoshop;Изображения;wiki_sigs.json
+53 4D 53 4E 46 32 30 30;0;ssp;SmartSniff Packets File;;Прочее;wiki_sigs.json
+5A 4D;0;exe;DOS ZM executable and its descendants (rare);Windows (запуск);Исполняемые;wiki_sigs.json
+2B 2F 76 38;0;;UTF-7 byte order mark for text;;Прочее;wiki_sigs.json
+2B 2F 76 39;0;;UTF-7 byte order mark for text;;Прочее;wiki_sigs.json
+2B 2F 76 2B;0;;UTF-7 byte order mark for text;;Прочее;wiki_sigs.json
+2B 2F 76 2F;0;;UTF-7 byte order mark for text;;Прочее;wiki_sigs.json
+0E FE FF;0;txt;SCSU byte order mark for text;;Прочее;wiki_sigs.json
+DD 73 66 73;0;;UTF-EBCDIC byte order mark for text;;Прочее;wiki_sigs.json
+25 21 50 53 2D 41 64 6F 62 65 2D 33 2E 30 20 45 50 53 46 2D 33 2E 30;0;eps,epsf;Encapsulated PostScript file version 3.0_File_Format,_Version_3.0-34);;Прочее;wiki_sigs.json
+25 21 50 53 2D 41 64 6F 62 65 2D 33 2E 31 20 45 50 53 46 2D 33 2E 30;0;eps,epsf;Encapsulated PostScript file version 3.1_File_Format,_Version_3.1-35);;Прочее;wiki_sigs.json
+3F 5F;0;hlp;Windows 3.x/95/98 Help file;;Прочее;wiki_sigs.json
+24 53 44 49 30 30 30 31;0;;System Deployment Image, a disk image format used by Microsoft;;Прочее;wiki_sigs.json
+52 49 46 46 ?? ?? ?? ?? 57 41 56 45;0;wav;Waveform Audio File Format;Проигрыватель Windows Media, Audacity, VLC;Аудио;wiki_sigs.json
+52 49 46 46 ?? ?? ?? ?? 41 56 49 20;0;avi;Audio Video Interleave video format;VLC, Проигрыватель Windows Media;Видео;wiki_sigs.json
+6D 61 69 6E 2E 62 73;0;mgw;Nintendo Game & Watch image file;;Прочее;wiki_sigs.json
+43 36 34 20 74 61 70 65 20 69 6D 61 67 65 20 66 69 6C 65;0;t64;Commodore 64 tape image;;Прочее;wiki_sigs.json
+43 36 34 20 43 41 52 54 52 49 44 47 45 20 20 20;0;crt;Commodore 64 cartridge image;;Прочее;wiki_sigs.json
+53 49 4D 50 4C 45 20 20 3D 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 54;0;fits;Flexible Image Transport System (FITS);;Прочее;wiki_sigs.json
+43 72 32 34;0;crx;Google Chrome extension or packaged app;;Прочее;wiki_sigs.json
+41 47 44 33;0;fh8;FreeHand 8 document;;Прочее;wiki_sigs.json
+05 07 00 00 42 4F 42 4F 05 07 00 00 00 00 00 00 00 00 00 00 00 01;0;cwk;AppleWorks 5 document;;Прочее;wiki_sigs.json
+06 07 E1 00 42 4F 42 4F 06 07 E1 00 00 00 00 00 00 00 00 00 00 01;0;cwk;AppleWorks 6 document;;Прочее;wiki_sigs.json
+78 61 72 21;0;xar;eXtensible ARchive format;;Прочее;wiki_sigs.json
+50 4D 4F 43 43 4D 4F 43;0;dat;Windows Files And Settings Transfer Repository See also USMT 3.0 (Win XP) and USMT 4.0 (Win 7) User Guides;;Прочее;wiki_sigs.json
+75 73 74 61 72 00 30 30;257;tar;tar archive;7-Zip, WinRAR;Архивы;wiki_sigs.json
+4F 41 52 ??;0;oar;OAR file archive format, where ?? is the format version.;;Прочее;wiki_sigs.json
+74 6F 78 33;0;tox;Open source portable voxel file;;Прочее;wiki_sigs.json
+44 43 4D 01 50 41 33 30;0;;Windows Update Binary Delta Compression file;;Прочее;wiki_sigs.json
+50 41 33 30;0;;Windows Update Binary Delta Compression file;;Прочее;wiki_sigs.json
+1F 8B;0;gz,tar.gz;GZIP compressed file;7-Zip, WinRAR;Архивы;wiki_sigs.json
+4D 49 4C 20;0;stg;"SEAN : Session Analysis" Training file. Also used in compatible software "Rpw : Rowperfect for Windows" and "RP3W : ROWPERFECT3 for Windows".;;Прочее;wiki_sigs.json
+41 54 26 54 46 4F 52 4D ?? ?? ?? ?? 44 4A 56;0;djvu,djv;DjVu document The following byte is either `55` (`U`) for single-page or `4D` (`M`) for multi-page documents.;DjVu-просмотрщик (WinDjView);Документы;wiki_sigs.json
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 43 45 52 54 49 46 49 43 41 54 45 20 52 45 51 55 45 53 54 2D 2D 2D 2D 2D;0;csr,pem;PEM encoded X.509 Certificate Signing Request;;Прочее;wiki_sigs.json
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 44 53 41 20 50 52 49 56 41 54 45 20 4B 45 59 2D 2D 2D 2D 2D;0;key,pem;PEM encoded X.509 PKCS#1 DSA private key;;Прочее;wiki_sigs.json
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 53 53 48 32 20 4B 45 59 2D 2D 2D 2D 2D;0;pub;OpenSSH public key file;;Прочее;wiki_sigs.json
+44 49 43 4D;128;dcm,dicom,medical,file,format;OpenSSH public key file;;Прочее;wiki_sigs.json
+3C 3F 78 6D 6C 20;0;;xml (UTF-8 or other 8-bit encodings);;Прочее;wiki_sigs.json
+CF 84 01;0;lep;Lepton compressed JPEG image;;Прочее;wiki_sigs.json
+C0 3B 39 98;0;;Linux EXT3/EXT4 jbd2 filesystem Journal;;Прочее;wiki_sigs.json
+52 49 46 46 ?? ?? ?? ?? 57 45 42 50;0;webp;Google WebP image file, where ?? ?? ?? ?? is the file size. More information on WebP File Header;Браузер, Просмотр фотографий, GIMP;Изображения;wiki_sigs.json
+27 05 19 56;0;;U-Boot / uImage. Das U-Boot Universal Boot Loader.;;Прочее;wiki_sigs.json
+54 41 50 45;0;;Microsoft Tape Format;;Прочее;wiki_sigs.json
+66 74 79 70 4D 53 4E 56;4;mp4;MPEG-4 video file;VLC, Проигрыватель Windows Media, Kinoplayer;Видео;wiki_sigs.json
+78 01;0;zlib;No Compression (no preset dictionary);;Прочее;wiki_sigs.json
+62 76 78 32;0;lzfse;LZFSE - Lempel-Ziv style data compression algorithm using Finite State Entropy coding. OSS by Apple.;;Прочее;wiki_sigs.json
+53 45 51 36;0;rc;RCFile columnar file format;;Прочее;wiki_sigs.json
+3C 72 6F 62 6C 6F 78 21;0;rbxl;Roblox place file;;Прочее;wiki_sigs.json
+65 87 78 56;0;p25,obt;PhotoCap Object Templates;;Прочее;wiki_sigs.json
+55 55 AA AA;0;pcv;PhotoCap Vector;;Прочее;wiki_sigs.json
+78 56 34;0;pbt,pdt,pea,peb,pet,pgt,pict,pjt,pkt,pmt;PhotoCap Template;;Прочее;wiki_sigs.json
+45 4D 58 32;0;ez2;Emulator Emaxsynth samples;;Прочее;wiki_sigs.json
+45 4D 55 33;0;ez3,iso;Emulator III synth samples;Проводник Windows (подключить), 7-Zip, UltraISO;Образы дисков;wiki_sigs.json
+1B 4C 75 61;0;luac;Lua bytecode;;Прочее;wiki_sigs.json
+62 6F 6F 6B 00 00 00 00 6D 61 72 6B 00 00 00 00;0;alias;macOS file Alias (Symbolic link);;Прочее;wiki_sigs.json
+62 6F 6F 6B;0;;macOS bookmark format;;Прочее;wiki_sigs.json
+5B 5A 6F 6E 65 54 72 61 6E 73 66 65 72 5D;0;;Identifier;;Прочее;wiki_sigs.json
+52 65 63 65 69 76 65 64 3A;0;eml;Email Message var5\[*citation needed* \];;Прочее;wiki_sigs.json
+20 02 01 62 A0 1E AB 07 02 00 00 00;0;tde;Tableau Datasource;;Прочее;wiki_sigs.json
+37 48 03 02 00 00 00 00 58 35 30 39 4B 45 59;0;kdb;KDB file;;Прочее;wiki_sigs.json
+52 53 56 4B 44 41 54 41;0;rs;QuickZip rs compressed archive;;Прочее;wiki_sigs.json
+3A 29 0A;0;sml;Smile file;;Прочее;wiki_sigs.json
+4A 6F 79 21;0;;Preferred Executable Format;;Прочее;wiki_sigs.json
+34 12 AA 55;0;vpk;VPK file, used to store game data for some Source Engine games;;Прочее;wiki_sigs.json
+2A 2A 41 43 45 2A 2A;7;ace;ACE (compressed file format)\[*citation needed* \];;Прочее;wiki_sigs.json
+60 EA;0;arj;ACE (compressed file format)\[*citation needed* \];;Прочее;wiki_sigs.json
+49 53 63 28;0;cab;InstallShield CAB Archive File;Проводник Windows, 7-Zip;Архивы;wiki_sigs.json
+4B 57 41 4A;0;;??\_;;Прочее;wiki_sigs.json
+53 5A 44 44;0;;??\_;;Прочее;wiki_sigs.json
+5A 4F 4F;0;zoo;Zoo (file format);;Прочее;wiki_sigs.json
+50 31 0A;0;pbm;Portable bitmap ASCII;;Прочее;wiki_sigs.json
+50 34 0A;0;pbm;Portable bitmap binary;;Прочее;wiki_sigs.json
+50 32 0A;0;pgm;Portable Gray Map ASCII;;Прочее;wiki_sigs.json
+50 35 0A;0;pgm;Portable Gray Map binary;;Прочее;wiki_sigs.json
+50 33 0A;0;ppm;Portable Pixmap ASCII;;Прочее;wiki_sigs.json
+50 36 0A;0;ppm;Portable Pixmap binary;;Прочее;wiki_sigs.json
+67 69 6D 70 20 78 63 66;0;xcf;XCF (file format);;Прочее;wiki_sigs.json
+2F 2A 20 58 50 4D 20 2A 2F;0;xpm,x,pixmap;XCF (file format);;Прочее;wiki_sigs.json
+41 46 46;0;aff;Advanced Forensics Format;;Прочее;wiki_sigs.json
+45 56 46 32;0;ex01;EnCase EWF version 2 format;;Прочее;wiki_sigs.json
+45 56 46;0;e01;EnCase EWF version 1 format;EnCase, FTK Imager, Autopsy;Образы дисков;wiki_sigs.json
+51 46 49;0;qcow;qcow file format;;Прочее;wiki_sigs.json
+52 49 46 58 ?? ?? ?? ?? 46 47 44 4D;0;dcr;Adobe Shockwave;;Прочее;wiki_sigs.json
+58 46 49 52 ?? ?? ?? ?? 4D 44 47 46;0;dir,dxr,drx;Macromedia Director file format;;Прочее;wiki_sigs.json
+52 49 46 58 ?? ?? ?? ?? 4D 56 39 33;0;dir,dxr,drx;Macromedia Director file format;;Прочее;wiki_sigs.json
+58 46 49 52 ?? ?? ?? ?? 33 39 56 4D;0;flv;Flash Video file;VLC, mpv;Видео;wiki_sigs.json
+46 4C 56;0;flv;Flash Video file;VLC, mpv;Видео;wiki_sigs.json
+3C 3C 3C 20 4F 72 61 63 6C 65 20 56 4D 20 56 69 72 74 75 61 6C 42 6F 78 20 44 69 73 6B 20 49 6D 61 67 65 20 3E 3E 3E;0;vdi;VirtualBox Virtual Hard Disk file format;;Прочее;wiki_sigs.json
+63 6F 6E 65 63 74 69 78;0;vhd;Windows Virtual PC Virtual Hard Disk file format;Проводник Windows (подключить), VirtualBox;Образы дисков;wiki_sigs.json
+49 73 5A 21;0;isz;Compressed ISO image;;Прочее;wiki_sigs.json
+44 41 41;0;daa;Direct Access Archive PowerISO;;Прочее;wiki_sigs.json
+4C 66 4C 65;0;evt;Windows Event Viewer file format;;Прочее;wiki_sigs.json
+45 6C 66 46 69 6C 65;0;evtx;Windows Event Viewer XML file format;;Прочее;wiki_sigs.json
+73 64 62 66;8;sdb;Windows customized database;;Прочее;wiki_sigs.json
+50 4D 43 43;0;grp;Windows 3.x Program Manager Program Group file format;;Прочее;wiki_sigs.json
+4B 43 4D 53;0;icm,icc,profile;Windows 3.x Program Manager Program Group file format;;Прочее;wiki_sigs.json
+72 65 67 66;0;dat,hiv;Windows Registry file;;Прочее;wiki_sigs.json
+44 52 41 43 4F;0;drc;3D model compressed with Google Draco;;Прочее;wiki_sigs.json
+23 25 4D 6F 64 75 6C 65;0;;Modulefile for Environment Modules;;Прочее;wiki_sigs.json
+4D 53 57 49 4D 00 00 00 D0 00 00 00 00;0;wim,swm,esd;Windows Imaging Format file;7-Zip, DISM;Образы дисков;wiki_sigs.json
+21 2D 31 53 4C 4F 42 1F;0;slob;Slob (sorted list of Object storages) is a read-only, compressed data store with dictionary-like interface;;Прочее;wiki_sigs.json
+AC ED;0;;Serialized Java Data;;Прочее;wiki_sigs.json
+DB 0A CE 00;0;;OpenGL Iris Perfomer .PFB (Performer Fast Binary);;Прочее;wiki_sigs.json
+48 5A 4C 52 00 00 00 18;0;hazelrules;Noodlesoft Hazel;;Прочее;wiki_sigs.json
+46 4C 68 64;0;flp;FL Studio Project File;;Прочее;wiki_sigs.json
+31 30 4C 46;0;flm;FL Studio Mobile Project File;;Прочее;wiki_sigs.json
+52 4B 4D 43 32 31 30;0;;Vormetric Encryption DPM Version 2.1 Header;;Прочее;wiki_sigs.json
+00 01 00 00 4D 53 49 53 41 4D 20 44 61 74 61 62 61 73 65;0;mny;Microsoft Money file;;Прочее;wiki_sigs.json
+01 FF 02 04 03 02;0;drw;Micrografx vector graphic file;;Прочее;wiki_sigs.json
+02 64 73 73;0;dss;Digital Speech Standard (Olympus, Grundig, & Phillips) v2;;Прочее;wiki_sigs.json
+03 64 73 73;0;dss;Digital Speech Standard (Olympus, Grundig, & Phillips) v3;;Прочее;wiki_sigs.json
+03 00 00 00 41 50 50 52;0;adx;Approach index file;;Прочее;wiki_sigs.json
+06 06 ED F5 D8 1D 46 E5 BD 31 EF E7 FE 74 B7 1D;0;indd;Adobe InDesign document;;Прочее;wiki_sigs.json
+07 53 4B 46;0;skf;SkinCrafter skin file;;Прочее;wiki_sigs.json
+07 64 74 32 64 64 74 64;0;dtd;DesignTools 2D Design file;;Прочее;wiki_sigs.json
+0A 16 6F 72 67 2E 62 69 74 63 6F 69 6E 2E 70 72;0;wallet;MultiBit Bitcoin wallet file;;Прочее;wiki_sigs.json
+0D 44 4F 43;0;doc;DeskMate Document file;Microsoft Word, LibreOffice Writer;Документы;wiki_sigs.json
+0E 4E 65 72 6F 49 53 4F;0;nri;Nero CD Compilation;;Прочее;wiki_sigs.json
+0E 57 4B 53;0;wks;DeskMate Worksheet;;Прочее;wiki_sigs.json
+0F 53 49 42 45 4C 49 55 53;0;sib;Sibelius Music - Score file;;Прочее;wiki_sigs.json
+23 20 4D 69 63 72 6F 73 6F 66 74 20 44 65 76 65 6C 6F 70 65 72 20 53 74 75 64 69 6F;0;dsp;Microsoft Developer Studio project file;;Прочее;wiki_sigs.json
+23 3F 52 41 44 49 41 4E 43 45 0A;0;hdr;Radiance High Dynamic Range image file;;Прочее;wiki_sigs.json
+23 40 7E 5E;0;vbe;VBScript Encoded script;;Прочее;wiki_sigs.json
+0D F0 1D C0;0;cdb;MikroTik WinBox Connection Database (Address Book);;Прочее;wiki_sigs.json
+23 45 58 54 4D 33 55;0;m3u,m3u8;Multimedia playlist;;Прочее;wiki_sigs.json
+6D 64 66 00;0;m;M2 Archive, used by game developer M2;;Прочее;wiki_sigs.json
+4B 50 4B 41;0;pak;Capcom RE Engine game data archives;;Прочее;wiki_sigs.json
+41 52 43;0;arc;Capcom MT Framework game data archives;;Прочее;wiki_sigs.json
+41 72 43;0;arc,cdx;FreeArc file;;Прочее;wiki_sigs.json
+D0 4F 50 53;0;pl;Interleaf PrinterLeaf / WorldView document format (now Broadvision QuickSilver);;Прочее;wiki_sigs.json
+6E 2B 31 00;344;nii;Single file NIfTI format, used extensively in biomedical imaging.;;Прочее;wiki_sigs.json
+6E 69 31 00;344;hdr;Header file of a .hdr/.img pair in NIfTI format, used extensively in biomedical imaging.;;Прочее;wiki_sigs.json
+52 41 46 36 34;0;;Report Builder file from Digital Metaphors;;Прочее;wiki_sigs.json
+56 49 53 33;0;;Resource file Visionaire 3.x Engine;;Прочее;wiki_sigs.json
+4D 53 48 7C;0;hl7;Health Level Seven (HL7) Standard for electronic data exchange;;Прочее;wiki_sigs.json
+42 53 48 7C;0;hl7;Health Level Seven (HL7) Standard for electronic data exchange;;Прочее;wiki_sigs.json
+70 77 72 64 61 74 61;0;pwrdata;SAP Power Monitor (version 1.1.0 and higher) data file;;Прочее;wiki_sigs.json
+1A 08;0;arc;ARC archive file;;Прочее;wiki_sigs.json
+2D 2D 2D 2D 2D 42 45 47 49 4E 20 50 47 50 20 50 55 42 4C 49 43 20 4B 45 49 20 42 4C 4F 43 4B 2D 2D 2D 2D 2D;0;asc;Armored PGP public key;;Прочее;wiki_sigs.json
+3A 42 61 73 65 20;0;cnt;Windows 3.x - Windows 95 Help Contents;;Прочее;wiki_sigs.json
+52 59 46 46 ?? ?? ?? ?? 54 52 49 44;0;trd,trid;VirtualDub;;Прочее;wiki_sigs.json
+41 53 54 4D 2D 45 35 37;0;e57;ASTM E57 3D file format;;Прочее;wiki_sigs.json
+AA AA AA AA;0;sys;Crowdstrike Channel File;;Исполняемые;wiki_sigs.json
+8C 0A 00;0;ucas;Unreal Engine Compressed Asset Storage file;;Прочее;wiki_sigs.json
+2D 3D 3D 2D 2D 3D 3D 2D 2D 3D 3D 2D 2D 3D 3D 2D;0;utoc;Unreal Engine Table of Contents file;;Прочее;wiki_sigs.json
+43 36 34 46 69 6C 65 00;0;;P00 (P01, P02,...);;Прочее;wiki_sigs.json
+44 55 43 4B;8;;DuckDB database file (source:;;Прочее;wiki_sigs.json
+4C 50 4B 53 48 48 52 48;0;journal;journald log file;;Прочее;wiki_sigs.json
+E0 01 00 EA;0;;Ion (serialization format) binary encoding;;Прочее;wiki_sigs.json
+42 53 44 49 46 46 34 30;0;;bsdiff binary patch;;Прочее;wiki_sigs.json
+7C 61 8A B2;0;hpapp,hpprgm,hpsettings;HP Prime graphing calculator file;;Прочее;wiki_sigs.json
+43 5A 50 58;0;czx;Czip X encrypted archive (v4.x);;Прочее;wiki_sigs.json
+43 50 43 48;0;pch;Clang pre-compiled header;;Прочее;wiki_sigs.json
+21 3C 73 79 6D 6C 69 6E 6B 3E;0;;Cygwin symlinks;;Прочее;wiki_sigs.json
+54 52 55 45 56 49 53 49 4F 4E 2D 58 46 49 4C 45 2E 00;0;;Truevision Targa Graphic file Trailer:;;Прочее;gck_sigs.json
+00 00 00 00 00 00 00 00;0;xxx;Compucon/Singer embroidery design file;;Прочее;gck_sigs.json
+00 00 00 00 00 00 00 00;512;rvt;Revit Project File subheader;;Прочее;gck_sigs.json
+00 00 00 00 14 00 00 00;0;tbi;Windows Disk Image file;;Прочее;gck_sigs.json
+00 00 00 00 62 31 05 00 09 00 00 00 00 20 00 00 00 09 00 00 00 00 00 00;8;dat;Bitcoin Core wallet.dat file;;Прочее;gck_sigs.json
+00 00 00 0C 6A 50 20 20;0;jp2;Various JPEG-2000 image file formats;;Изображения;gck_sigs.json
+00 00 01 B?;0;mpeg,mpg;MPEG video file 00 00 01 B7 (...·);VLC, Проигрыватель Windows Media;Видео;gck_sigs.json
+00 00 1A 00 00 10 04 00;0;wk3;Lotus 1-2-3 spreadsheet (v3) file;;Прочее;gck_sigs.json
+00 00 1A 00 02 10 04 00;0;wk4,wk5;Lotus 1-2-3 spreadsheet (v4, v5) file;;Прочее;gck_sigs.json
+00 00 FF FF FF FF;6;hlp;Windows Help file;;Прочее;gck_sigs.json
+00 01 00 00 4D 53 49 53;0;mny;AM Datab Microsoft Money file;;Прочее;gck_sigs.json
+00 01 00 00 53 74 61 6E;0;accdb;dard ACE Microsoft Access 2007 file;Microsoft Access;Базы данных;gck_sigs.json
+00 01 00 08 00 01 00 01;0;img;Ventura Publisher/GEM VDI Image Format Bitmap file;;Прочее;gck_sigs.json
+00 01 01;0;flt;OpenFlight 3D file;;Прочее;gck_sigs.json
+00 01 42 41;0;aba;Palm Address Book Archive file;;Прочее;gck_sigs.json
+00 06 15 61 00 00 00 02;0;;Netscape Navigator (v4) database file;;Прочее;gck_sigs.json
+00 0D BB A0;0;;Mbox table of contents file. (NOTE: The next four bytes;;Прочее;gck_sigs.json
+00 11 AF;0;fli;FLIC Animation file;;Прочее;gck_sigs.json
+00 14 00 00 01 02 ?? ??;0;;BIOS details in RAM images;;Прочее;gck_sigs.json
+00 1E 84 90 00 00 00 00;0;snm;Netscape Communicator (v4) mail folder;;Прочее;gck_sigs.json
+00 20 AF 30;0;tpl;Wii images container;;Прочее;gck_sigs.json
+00 3B 05 00 01 00 00 00;0;;Paessler PRTG Monitoring System database file;;Прочее;gck_sigs.json
+00 5C 41 B1 FF;0;enc;Mujahideen Secrets 2 encrypted file;;Прочее;gck_sigs.json
+00 6D 02;0;;mcrypt v2.2 encrypted file;;Прочее;gck_sigs.json
+00 6D 03;0;;mcrypt v2.5 encrypted file;;Прочее;gck_sigs.json
+00 6E 1E F0;512;ppt;PowerPoint presentation subheader (MS Office);Microsoft PowerPoint, LibreOffice Impress;Документы;gck_sigs.json
+00 BF;0;sol;Adobe Flash shared object file (e.g., Flash cookies);;Прочее;gck_sigs.json
+00 FF FF FF FF FF FF FF;0;mdf;Alcohol 120% CD image;;Прочее;gck_sigs.json
+01 00 00 00;0;emf;Extended (Enhanced) Windows Metafile Format, printer spool file (0x18-17 & 0xC4-36 is Win2K/NT, 0x5C0-1 is WinXP);;Прочее;gck_sigs.json
+01 00 00 00 01;0;pic;Unknown type picture file;;Прочее;gck_sigs.json
+01 00 02 00;0;arf;Webex Advanced Recording Format files.;;Прочее;gck_sigs.json
+01 00 39 30;0;fdb,gdb;Firebird and Interbase database files, respectively. See IBPhoenix for more information.;;Прочее;gck_sigs.json
+01 01 47 19 A4 00 00 00;0;tbi;The Bat! secure e-mail Message Base Index file;;Прочее;gck_sigs.json
+01 0F 00 00;0;mdf;Microsoft SQL Server 2000 database;;Прочее;gck_sigs.json
+01 10;0;;Novell LANalyzer capture file;;Прочее;gck_sigs.json
+01 C0 0C;0;hed;HighEdit document;;Прочее;gck_sigs.json
+01 DA 01 01 00 03;0;rgb;Silicon Graphics RGB Bitmap;;Прочее;gck_sigs.json
+03 00 00 00;0;nfc;Nokia PC Suite Content Copier file Quicken price history file;;Прочее;gck_sigs.json
+04 00 00 00 ?? ?? ?? ??;0;;05 00 00 00 xx xx xx xx INFO2 Windows recycle bin file. NOTE: Bytes 12-13 indicate the size of each INFO2 record, the most common value is 0x20-03 (0x0320 =...;;Прочее;gck_sigs.json
+06 06 ED F5 D8 1D 46 E5;0;indd;Adobe InDesign document;;Прочее;gck_sigs.json
+06 0E 2B 34 02 05 01 01;0;mxf;Material Exchange Format file;;Прочее;gck_sigs.json
+08 00 45;0;;Possibly, maybe, might be a fragment of an Ethernet frame carrying;;Прочее;gck_sigs.json
+09 08 10 00 00 06 05 00;512;xls;Excel spreadsheet subheader (MS Office);Microsoft Excel, LibreOffice Calc;Документы;gck_sigs.json
+0A 16 6F 72 67 2E 62 69;0;wallet;MultiBit Bitcoin wallet file;;Прочее;gck_sigs.json
+0C ED;0;;Monochrome Picture TIFF bitmap file (unconfirmed);;Прочее;gck_sigs.json
+0F 00 E8 03;512;ppt;PowerPoint presentation subheader (MS Office);Microsoft PowerPoint, LibreOffice Impress;Документы;gck_sigs.json
+0F 53 49 42 45 4C 49 55;0;sib;Sibelius Music - Score file;;Прочее;gck_sigs.json
+10 00 00 00;0;;Easy CD Creator 5 Layout file;;Прочее;gck_sigs.json
+1A 00 00;0;ntf;Lotus Notes database template;;Прочее;gck_sigs.json
+1A 0?;0;arc;LH archive file, old version (where x = 0x2, 0x3, 0x4, 0x8 or 0x9 for types 1-5, respectively);;Прочее;gck_sigs.json
+1A 35 01 00;0;eth;GN Nettest WinPharoah capture file;;Прочее;gck_sigs.json
+1A 52 54 53 20 43 4F 4D;0;dat;Runtime Software compressed disk image;;Прочее;gck_sigs.json
+1D 7D;0;;WordStar Version 5.0/6.0 document;;Прочее;gck_sigs.json
+21 0D 0A 43 52 52 2F 54;0;bsb;his elec hart was the auth ority of NOAA Raster Navigation Chart (RNC®) file (https://charts.noaa.gov/RNCs/RNCs.shtml). See also the BSB/KAP File Format spec...;;Прочее;gck_sigs.json
+21 12;0;ain;AIN Compressed Archive;;Прочее;gck_sigs.json
+23 20;0;msi;Cerius2 file;Windows Installer (двойной клик);Исполняемые;gck_sigs.json
+23 20 44 69 73 6B 20 44;0;vmdk;VMware 4 Virtual Disk description file (split disk);VMware, VirtualBox;Образы дисков;gck_sigs.json
+23 20 4D 69 63 72 6F 73;0;dsp;oft Deve loper St Microsoft Developer Studio project file;;Прочее;gck_sigs.json
+23 20 54 68 69 73 20 69;0;eta;Google Earth Keyhole Placemark file;;Прочее;gck_sigs.json
+23 3F 52 41 44 49 41 4E;0;hdr;Radiance High Dynamic Range image file;;Прочее;gck_sigs.json
+23 4E 42 46;0;nbf;NVIDIA Scene Graph binary file;;Прочее;gck_sigs.json
+23 50 45 43 30 30 30 31;0;pec;Brother/Babylock/Bernina Home Embroidery file;;Прочее;gck_sigs.json
+23 50 45 53 30;0;pes;Brother/Babylock/Bernina Home Embroidery file;;Прочее;gck_sigs.json
+25 21 50 53 2D 41 64 6F;0;ps;PostScript file;Ghostscript, Adobe Acrobat, SumatraPDF;Документы;gck_sigs.json
+25 50 44 46;0;pdf,fdf,ai;Adobe Portable Document Format, Forms Document Format, and Illustrator graphics files 0A 25 25 45 4F 46 (.%%EOF) 0A 25 25 45 4F 46 0A (.%%EOF.) 0D 0A 25 25 4...;Adobe Acrobat Reader, браузер, SumatraPDF;Документы;gck_sigs.json
+25 62 69 74 6D 61 70;0;fbm;Fuzzy bitmap (FBM) file;;Прочее;gck_sigs.json
+28 54 68 69 73 20 66 69;0;hqx;(This fi le must be conve rted wit Macintosh BinHex 4 Compressed Archive;;Прочее;gck_sigs.json
+2A 2A 2A 20 20 49 6E 73;0;log;Symantec Wise Installer log file;;Прочее;gck_sigs.json
+2E 52 45 43;0;ivr;RealPlayer video file (V11 and later);;Прочее;gck_sigs.json
+2E 72 61 FD 00;0;;RealAudio streaming media file;;Прочее;gck_sigs.json
+2F 2F 20 3C 21 2D 2D 20;0;msf;Thunderbird|Mozilla Mail Summary File;;Прочее;gck_sigs.json
+30 26 B2 75 8E 66 CF 11;0;asf,wma,wmv;Microsoft Windows Media Audio/Video File (Advanced Systems Format);Проигрыватель Windows Media, VLC;Аудио;gck_sigs.json
+30 31 4F 52 44 4E 41 4E;0;ntf;National Transfer Format Map File;;Прочее;gck_sigs.json
+31 BE;0;wri;Microsoft Write file;;Прочее;gck_sigs.json
+32 03 10 00 00 00 00 00;0;pcs;Pfaff Home Embroidery file;;Прочее;gck_sigs.json
+34 CD B2 A1;0;;Extended tcpdump (libpcap) capture file (Linux/Unix);;Прочее;gck_sigs.json
+37 E4 53 96 C9 DB D6 07;0;;zisofs compression format, recognized by some Linux kernels. See the;;Прочее;gck_sigs.json
+3A 56 45 52 53 49 4F 4E;0;sle;Surfplan kite project file;;Прочее;gck_sigs.json
+3C 21 64 6F 63 74 79 70;0;dci;AOL HTML mail file;;Прочее;gck_sigs.json
+3C 3F;0;wsc;Windows Script Component;;Прочее;gck_sigs.json
+3C 43 54 72 61 6E 73 54;0;mxf;Picasa movie project file;;Прочее;gck_sigs.json
+3C 43 73 6F 75 6E 64 53;0;csd;Csound music file;;Прочее;gck_sigs.json
+3C 48 50 53 20 76 65 72;0;dcm;DCM 3D model (generic) file;;Прочее;gck_sigs.json
+3C 4B 65 79 68 6F 6C 65 3E;0;eta;Google Earth Keyhole Overlay file;;Прочее;gck_sigs.json
+3C 4D 61 6B 65 72 46 69;0;fm,mif;Adobe FrameMaker file;;Прочее;gck_sigs.json
+3C 67 70 78 20 76 65 72;0;gpx;GPS eXchange file (v1.1 schema);;Прочее;gck_sigs.json
+3C 6B 39 73 65 74 74 69 6E 67 73;58;k9s;K-9 Mail settings file (Android e-mail app);;Прочее;gck_sigs.json
+3C 7E 36 3C 5C 25 5F 30;0;b85;ASCII85 (aka BASE85) encoded file, sometimes used with PostScript and PDF.;;Прочее;gck_sigs.json
+3E 00 03 00 FE FF 09 00 06;24;wb3;Quatro Pro for Windows 7.0 Notebook file;;Прочее;gck_sigs.json
+40 40 40 20 00 00 40 40 40 40;32;enl;EndNote Library File;;Прочее;gck_sigs.json
+41 42 6F 78;0;abox2;Analog Box circuit files;;Прочее;gck_sigs.json
+41 43;0;dwg;Generic AutoCAD drawing file;;Прочее;gck_sigs.json
+41 43 53 44;0;;Miscellaneous AOL parameter and information files;;Прочее;gck_sigs.json
+41 45 53;0;aes;AES Crypt file format. (The fourth byte is the version number, 0-2.);;Прочее;gck_sigs.json
+41 4D 59 4F;0;syw;Harvard Graphics symbol graphic;;Прочее;gck_sigs.json
+41 4F 4C 20 46 65 65 64;0;bag;AOL Feed AOL and AIM buddy list file;;Прочее;gck_sigs.json
+41 4F 4C 44 42;0;aby,idx;AOL database files: address book (ABY) and user configuration data (MAIN.IDX);;Прочее;gck_sigs.json
+41 4F 4C 49 44 58;0;ind;AOL client preferences/settings file (MAIN.IND);;Прочее;gck_sigs.json
+41 4F 4C 49 4E 44 45 58;0;abi;AOL address book index file;;Прочее;gck_sigs.json
+41 4F 4C 56 4D 31 30 30;0;org,pfc;AOL personal file cabinet (PFC) file NOTE: See PFC-Details.zip for PFC file format information.;;Прочее;gck_sigs.json
+41 56 47 36 5F 49 6E 74;0;dat;AVG6 Integrity database file;;Прочее;gck_sigs.json
+41 72 43 01;0;arc;FreeArc compressed file;;Прочее;gck_sigs.json
+42 41 41 44;0;;NTFS Master File Table (MFT) entry (1,024 bytes);;Прочее;gck_sigs.json
+42 44 69 63;0;bdic;Google Chrome dictionary file;;Прочее;gck_sigs.json
+42 45 47 49 4E 3A 56 43;0;vcf;vCard file;;Прочее;gck_sigs.json
+42 4C 49 32 32 33;0;bli,rbi;Thomson Speedtouch series WLAN router firmware;;Прочее;gck_sigs.json
+42 4F 4F 4B 4D 4F 42 49;0;prc;Palmpilot resource file;;Прочее;gck_sigs.json
+42 65 67 69 6E 20 50 75;0;apuf;Begin Pu ffer Dat Puffer ASCII-armored encrypted archive;;Прочее;gck_sigs.json
+42 6C 69 6E 6B 20 62 79;0;bli;Blink by BLINK compressed archive;;Прочее;gck_sigs.json
+43 23 2B 44 A4 43 4D A5;0;rtd;RagTime document file;;Прочее;gck_sigs.json
+43 41 54 20;0;iff;Electronic Arts' Interchange Format Files (IFF) format.;;Прочее;gck_sigs.json
+43 42 46 49 4C 45;0;cbd;WordPerfect dictionary file (unconfirmed);;Прочее;gck_sigs.json
+43 44 30 30 31;0;iso;ISO-9660 CD Disc Image This signature usually occurs at byte offset 32769 (0x8001), 34817 (0x8801), or 36865 (0x9001). More information can be found at MacTe...;Проводник Windows (подключить), 7-Zip, UltraISO;Образы дисков;gck_sigs.json
+43 44 46;0;nc;NetCDF (Network Common Data Form) generic files;;Прочее;gck_sigs.json
+43 49 53 4F;0;cso;Compressed ISO (CISO) CD image;;Прочее;gck_sigs.json
+43 4D 4D 4D 15 00 00 00;0;;Windows 7 thumbcache_sr.db or other thumbcache file (except thumbcache_idx.db);;Прочее;gck_sigs.json
+43 4D 58 31;0;clb;Corel Binary metafile;;Прочее;gck_sigs.json
+43 4F 4D 2B;0;clb;COM+ Catalog file;;Прочее;gck_sigs.json
+43 4F 57 44;0;vmdk;VMware 3 Virtual Disk (portion of a split disk) file;VMware, VirtualBox;Образы дисков;gck_sigs.json
+43 50 54 37 46 49 4C 45;0;cpt;Corel Photopaint file;;Прочее;gck_sigs.json
+43 50 54 46 49 4C 45;0;cpt;Corel Photopaint file;;Прочее;gck_sigs.json
+43 52 45 47;0;dat;Windows 9x registry hive;;Прочее;gck_sigs.json
+43 52 55 53 48 20 76;0;cru;Crush compressed archive;;Прочее;gck_sigs.json
+43 61 6C 63 75 6C 75 78;0;cin;Calculux Indoor lighting design software project file;;Прочее;gck_sigs.json
+43 61 74 61 6C 6F 67 20;0;ctf;WhereIsIt Catalog file;;Прочее;gck_sigs.json
+43 6C 69 65 6E 74 20 55;0;dat;Microsoft Internet Explorer cache file (index.dat) file;;Прочее;gck_sigs.json
+43 72 4F 44;0;crx;Google Chromium patch update;;Прочее;gck_sigs.json
+43 72 65 61 74 69 76 65;0;voc;Creative Voice audio file;;Прочее;gck_sigs.json
+44 41 41 00 00 00 00 00;0;daa;PowerISO Direct-Access-Archive image;;Прочее;gck_sigs.json
+44 41 58 00;0;dax;DAX Compressed CD image;;Прочее;gck_sigs.json
+44 42 46 48;0;;Palm Zire photo database;;Прочее;gck_sigs.json
+44 4D 53 21;0;dms;Amiga DiskMasher compressed archive;;Прочее;gck_sigs.json
+44 4F 53;0;adf;Amiga disk file;;Прочее;gck_sigs.json
+44 53 54 62;0;dst;DST compressed file;;Прочее;gck_sigs.json
+44 56 44;0;dvr;DVR-Studio stream file DVD info file;;Прочее;gck_sigs.json
+45 45 53 63 68 65 6D 61;0;dcm;KiCad Documentation file;;Прочее;gck_sigs.json
+45 4C 49 54 45 20 43 6F;0;cdr;Elite Plus Commander saved game file;;Прочее;gck_sigs.json
+45 4E 54 52 59 56 43 44;0;vcd;VideoVCD (GNU VCDImager) file;;Прочее;gck_sigs.json
+45 52 02 00 00;0;iso;Apple ISO 9660/HFS hybrid CD image;Проводник Windows (подключить), 7-Zip, UltraISO;Образы дисков;gck_sigs.json
+45 52 46 53 53 41 56 45;0;dat;Kroll EasyRecovery Saved Recovery State file;;Прочее;gck_sigs.json
+45 50;0;mdi;Microsoft Document Imaging file;;Прочее;gck_sigs.json
+45 56 46 32 0D 0A 81;0;;EnCase® Evidence File Format Version 2. *nn* are the segment sequence number, taking on values 00..99, AA, AB...AZ, BA, BB...BZ, etc. See the EWF 2 specifica...;;Прочее;gck_sigs.json
+45 86 00 00 06 00;0;qbb;Intuit QuickBooks backup file;;Прочее;gck_sigs.json
+46 41 58 43 4F 56 45 52;0;cpe;Microsoft Fax Cover Sheet;;Прочее;gck_sigs.json
+46 44 42 48 00;0;fdb;Fiasco database definition file;;Прочее;gck_sigs.json
+46 45 44 46;0;sbv;(Unknown file type);;Прочее;gck_sigs.json
+46 49 4C 45;0;;NTFS Master File Table (MFT) entry (1,024 bytes);;Прочее;gck_sigs.json
+46 4F 52 4D 00;0;aiff;Audio Interchange File DAKX Compressed Audio;VLC, Audacity;Аудио;gck_sigs.json
+46 72 6F 6D 20 20 20;0;from;From ??? 46 72 6F 6D 3A 20 From: A commmon file extension for e-mail files. Signatures shown here are for Netscape, Eudora, and a generic signature, respecti...;;Прочее;gck_sigs.json
+47 46 31 50 41 54 43 48;0;pat;Advanced Gravis Ultrasound patch file;;Прочее;gck_sigs.json
+47 50 41 54;0;pat;GIMP (GNU Image Manipulation Program) pattern file;;Прочее;gck_sigs.json
+47 58 32;0;;Show Partner graphics file (not confirmed);;Прочее;gck_sigs.json
+47 65 6E 65 74 65 63 20;0;g64;Genetec video archive;;Прочее;gck_sigs.json
+48 44 52 2A 50 6F 77 65;0;pbd;SAP PowerBuilder integrated development environment file;;Прочее;gck_sigs.json
+48 45 41 44 45 52 20 52;0;xpt;SAS Transport dataset file format;;Прочее;gck_sigs.json
+48 48 47 42 31;0;sh3;Harvard Graphics presentation file;;Прочее;gck_sigs.json
+49 20 49;0;tif,tiff;Tagged Image File Format file;Просмотр фотографий, Photoshop, GIMP;Изображения;gck_sigs.json
+49 49 1A 00 00 00 48 45;0;crw;Canon digital camera RAW file;;Прочее;gck_sigs.json
+49 4D 4D 4D 15 00 00 00;0;;Windows 7 thumbcache_idx.db file;;Прочее;gck_sigs.json
+49 54 4F 4C 49 54 4C 53;0;lit;Microsoft Reader eBook file;;Прочее;gck_sigs.json
+49 54 53 46;0;chi,chm;Microsoft Compiled HTML Help File;Просмотрщик CHM (hh.exe);Документы;gck_sigs.json
+49 6E 6E 6F 20 53 65 74;0;dat;Inno Set up Unins tall Log Inno Setup Uninstall Log file;;Прочее;gck_sigs.json
+49 6E 74 65 72 40 63 74;0;ipd;ive Page Inter@ctive Pager Backup (BlackBerry) backup file;;Прочее;gck_sigs.json
+4A 41 52 43 53 00;0;jar;JARCS compressed archive;Java (java -jar), 7-Zip;Исполняемые;gck_sigs.json
+4A 47 03 0E;0;art;AOL ART file For 0x4A-47-03-0E: D0 CB 00 00 (ÐË..) For 0x4A-47-04-0E: CF C7 CB (ÏÇË);;Прочее;gck_sigs.json
+4B 44 4D 56;0;vmdk;VMware 4 Virtual Disk (monolitic disk) file;VMware, VirtualBox;Образы дисков;gck_sigs.json
+4B 47 42 5F 61 72 63 68;0;kgb;KGB archive;;Прочее;gck_sigs.json
+4B 49 00 00;0;shd;Windows 9x printer spool file;;Прочее;gck_sigs.json
+4B 57 41 4A 88 F0 27 D1;0;;KWAJ file format used by DOS COMPRESS.EXE and EXPAND.EXE commands. This command compresses a single file, replacing the last character in the file name with...;;Прочее;gck_sigs.json
+4C 41 3A;0;dst;Tajima embroidery sticj image file;;Прочее;gck_sigs.json
+4C 45 46 32 0D 0A 82 00;0;;Logical File Evidence Format (EWF2-Lx01), used in Expert Witness Compression Format (EWF) version 2 for Guidance Software Encase. *nn* are the segment sequen...;;Прочее;gck_sigs.json
+4C 49 53 54;0;iff;Electronic Arts' Interchange Format Files (IFF) format.;;Прочее;gck_sigs.json
+4C 4E 02 00;0;gid;Windows Help index file Windows Help file;;Прочее;gck_sigs.json
+4C 50 46 20 00 01;0;anm;DeluxePaint Animation file;;Прочее;gck_sigs.json
+4C 56 46 09 0D 0A FF 00;0;;Logical File Evidence Format (EWF-L01) as used in Expert Witness Compression Format (EWF) for Guidance Software Encase. Byte offset 9 (i.e., byte #10) contai...;;Прочее;gck_sigs.json
+4D 2D 57 20 50 6F 63 6B;0;pdb;et Dicti Merriam-Webster Pocket Dictionary file;;Прочее;gck_sigs.json
+4D 41 52 31 00;0;mar;Mozilla archive;;Прочее;gck_sigs.json
+4D 41 52 43;0;mar;Microsoft/MSN MARC archive;;Прочее;gck_sigs.json
+4D 41 54 4C 41 42 20 35;0;mat;MATLAB v5 workspace file (includes creation timestamp);;Прочее;gck_sigs.json
+4D 41 72 30 00;0;mar;MAr compressed archive;;Прочее;gck_sigs.json
+4D 43 57 20 54 65 63 68;0;mte;MCW Tech TargetExpress target file;;Прочее;gck_sigs.json
+4D 44 4D 50 93 A7;0;hdmp;Windows heap dump file Windows minidump file;;Прочее;gck_sigs.json
+4D 49 4C 45 53;0;mls;Milestones v1.0 project management and scheduling software (Also see "MV2C" and "MV214" signatures);;Прочее;gck_sigs.json
+4D 4C 53 57;0;mls;Skype localization data file;;Прочее;gck_sigs.json
+4D 4D 4D 44 00 00;0;mmf;Yamaha Corp. Synthetic music Mobile Application Format (SMAF) for multimedia files that can be played on hand-held devices.;;Прочее;gck_sigs.json
+4D 52 56 4E;0;nvram;VMware BIOS (non-volatile RAM) state file;;Прочее;gck_sigs.json
+4D 53 46 54 02 00 01 00;0;tlb;OLE, SPSS, or Visual C++ type library file;;Прочее;gck_sigs.json
+4D 53 48 7C 5E 7E 5C 26;0;hl7;Health Level-7 data (pipe delimited) file;;Прочее;gck_sigs.json
+4D 53 57 49 4D;0;wim;Microsoft Windows Imaging Format file;7-Zip, DISM;Образы дисков;gck_sigs.json
+4D 53 5F 56 4F 49 43 45;0;cdr,dvf;Sony Compressed Voice File Sony Memory Stick Compressed Voice file;;Прочее;gck_sigs.json
+4D 56;0;dsn;CD Stomper Pro label file;;Прочее;gck_sigs.json
+4D 56 32 31 34;0;mls;Milestones v2.1b project management and scheduling software (Also see "MILES" and "MV2C" signatures);;Прочее;gck_sigs.json
+4D 56 32 43;0;mls;Milestones v2.1a project management and scheduling software (Also see "MILES" and "MV214" signatures);;Прочее;gck_sigs.json
+4D 69 63 72 6F 73 6F 66;0;pdb;Microsoft C++ debugging symbols file;;Прочее;gck_sigs.json
+4D 69 63 72 6F 73 6F 66 74 20 57 69 6E 64 6F 77 73 20 4D 65 64 69 61 20 50 6C 61 79 65 72 20 2D 2D 20;84;wpl;Windows Media Player playlist;;Прочее;gck_sigs.json
+4D 73 52 63 66;0;gdb;VMapSource GPS Waypoint Database;;Прочее;gck_sigs.json
+4E 41 56 54 52 41 46 46;0;dat;TomTom traffic data file;;Прочее;gck_sigs.json
+4E 42 2A 00;0;jnt,jtp;MS Windows journal file;;Прочее;gck_sigs.json
+4E 45 53 4D 1A 01;0;nsf;NES Sound file;;Прочее;gck_sigs.json
+4E 49 54 46 30;0;ntf;National Imagery Transmission Format (NITF) file;;Прочее;gck_sigs.json
+4E 61 6D 65 3A 20;0;cod;Agent newsreader character map file;;Прочее;gck_sigs.json
+4F 50 43 4C 44 41 54;0;attachment;1Password 4 Cloud Keychain encrypted attachment;;Прочее;gck_sigs.json
+4F 50 4C 44 61 74 61 62;0;dbf;Psion Series 3 Database file;;Прочее;gck_sigs.json
+4F 54 54 4F 00;0;otf;OpenType font file;Просмотр шрифтов Windows;Шрифты;gck_sigs.json
+4F 67 67 53 00 02 00 00;0;oga,ogg,ogv,ogx;Ogg Vorbis Codec compressed Multimedia file;VLC, foobar2000;Аудио;gck_sigs.json
+4F 7B;0;;Visio/DisplayWrite 4 text file (unconfirmed);;Прочее;gck_sigs.json
+50 00 00 00 20 00 00 00;0;idx;Quicken QuickFinder Information File;;Прочее;gck_sigs.json
+50 41 43 4B;0;pak;Quake archive file;;Прочее;gck_sigs.json
+50 41 47 45 44 55 36 34;0;dmp;Windows 64-bit memory dump;;Прочее;gck_sigs.json
+50 41 47 45 44 55 4D 50;0;dmp;Windows memory dump;;Прочее;gck_sigs.json
+50 41 58;0;pax;PAX password protected bitmap;;Прочее;gck_sigs.json
+50 44 4E 33;0;pdn;Paint.NET image (v3);;Прочее;gck_sigs.json
+50 45 53 54;0;dat;PestPatrol data/scan strings;;Прочее;gck_sigs.json
+50 47 50 64 4D 41 49 4E;0;pgd;PGP disk image;;Прочее;gck_sigs.json
+50 49 43 54 00 08;0;img;ADEX Corp. ChromaGraph Graphics Card Bitmap Graphic file;;Прочее;gck_sigs.json
+50 4B 03 04 0A 00 02 00;0;epub;Open Publication Structure eBook file. (Should also include the string: mimetypeapplication/epub+zip);Calibre, SumatraPDF, Thorium;Документы;gck_sigs.json
+50 4B 03 04 14 00 01 00;0;zip;ZLock Pro encrypted ZIP;Проводник Windows, 7-Zip, WinRAR;Архивы;gck_sigs.json
+50 4B 03 04 14 00 06 00;0;docx,pptx,xlsx;Microsoft Office Open XML Format (OOXML) Document NOTE: There is no subheader for MS OOXML files as there is with DOC, PPT, and XLS files. To better understa...;Microsoft Word, LibreOffice Writer;Документы;gck_sigs.json
+50 4B 03 04 14 00 08 00;0;jar;Java archive;Java (java -jar), 7-Zip;Исполняемые;gck_sigs.json
+50 4B 4C 49 54 45;30;zip;PKLITE compressed ZIP archive (see also PKZIP);Проводник Windows, 7-Zip, WinRAR;Архивы;gck_sigs.json
+50 4B 53 70 58;526;zip;PKSFX self-extracting executable compressed file (see also PKZIP);Проводник Windows, 7-Zip, WinRAR;Архивы;gck_sigs.json
+50 4E 43 49 55 4E 44 4F;0;dat;Norton Disk Doctor undo file;;Прочее;gck_sigs.json
+50 53 46 12;0;dsf;Dreamcast Sound Format file, a subset of the Portable Sound Format.;;Прочее;gck_sigs.json
+50 55 46 58;0;puf;Puffer encrypted archive;;Прочее;gck_sigs.json
+50 61 56 45;0;;Parrot Video Encapsulation file;;Прочее;gck_sigs.json
+51 45 4C 20;92;qel;Quicken data file;;Прочее;gck_sigs.json
+51 57 20 56 65 72 2E 20;0;abd,qsd;Quicken data file;;Прочее;gck_sigs.json
+52 00 6F 00 6F 00 74 00 20 00 45 00 6E 00 74 00 72 00 79 00;512;msg;Outlook/Exchange message subheader (MS Office);;Прочее;gck_sigs.json
+52 41 5A 41 54 44 42 31;0;dat;Shareaza (Windows P2P client) thumbnail;;Прочее;gck_sigs.json
+52 44 58 32 0A;0;rdata;R (programming language) saved work space;;Прочее;gck_sigs.json
+52 45 47 45 44 49 54;0;reg,sud;Windows NT Registry and Registry Undo files;;Прочее;gck_sigs.json
+52 45 56 4E 55 4D 3A 2C;0;adf;Antenna data file;;Прочее;gck_sigs.json
+52 49 46 46 ?? ?? ?? ??;0;avi;Resource Interchange File Format -- Windows Audio Video Interleave file, where *xx xx xx xx* is the file size (little endian);VLC, Проигрыватель Windows Media;Видео;gck_sigs.json
+52 54 53 53;0;cap;Windows NT Netmon capture file;;Прочее;gck_sigs.json
+52 65 74 75 72 6E 2D 50;0;eml;A commmon file header for e-mail files.;;Прочее;gck_sigs.json
+53 43 43 41;4;pf;Windows prefetch file. The first four bytes indicate the OS: 0x11-00-00-00 = XP, 0x17-00-00-00 = Vista/Win7, and 0x1A-00-00-00 = Win8.1 (and probably Win8, a...;;Прочее;gck_sigs.json
+53 43 48 6C;0;ast;Need for Speed: Underground Audio file;;Прочее;gck_sigs.json
+53 43 4D 49;0;img;Img Software Set Bitmap;;Прочее;gck_sigs.json
+53 48 4F 57;0;shw;Harvard Graphics DOS Ver. 2/x Presentation file;;Прочее;gck_sigs.json
+53 49 45 54 52 4F 4E 49;0;cpi;Sietronics CPI XRD document;;Прочее;gck_sigs.json
+53 49 54 21 00;0;sit;StuffIt compressed archive;;Прочее;gck_sigs.json
+53 4D 41 52 54 44 52 57;0;sdr;SmartDraw Drawing file;;Прочее;gck_sigs.json
+53 50 46 49 00;0;spf;StorageCraft ShadownProtect backup file;;Прочее;gck_sigs.json
+53 50 56 42;0;spvchain;MultiBit Bitcoin blockchain file;;Прочее;gck_sigs.json
+53 51 4C 4F 43 4F 4E 56;0;cnv;DB2 conversion file;;Прочее;gck_sigs.json
+53 51 4C 69 74 65 20 66;0;;SQLite database file;;Прочее;gck_sigs.json
+53 5A 20 88 F0 27 33 D1;0;;QBASIC SZDD file header variant. (See the SZDD or KWAJ format entries;;Прочее;gck_sigs.json
+53 6D 62 6C;0;sym;(Unconfirmed file type. Likely type is Harvard Graphics Version 2.x graphic symbol or Windows SDK graphic symbol);;Прочее;gck_sigs.json
+53 74 75 66 66 49 74 20;0;sit;StuffIt compressed archive;;Прочее;gck_sigs.json
+53 75 70 65 72 43 61 6C;0;cal;SuperCalc worksheet;;Прочее;gck_sigs.json
+54 48 50 00;0;thp;Wii/GameCube video file;;Прочее;gck_sigs.json
+54 68 69 73 20 69 73 20;0;info;This is UNIX GNU Info Reader File;;Прочее;gck_sigs.json
+55 43 45 58;0;uce;Unicode extensions;;Прочее;gck_sigs.json
+55 46 41 C6 D2 C1;0;ufa;UFA compressed archive;;Прочее;gck_sigs.json
+55 46 4F 4F 72 62 69 74;0;dat;UFO Capture v2 map file;;Прочее;gck_sigs.json
+55 6E 46 69 6E 4D 46;0;mf4;Unfinalized Measurement Data Format (MDF) file;;Прочее;gck_sigs.json
+56 43 50 43 48 30;0;pch;Visual C PreCompiled header file;;Прочее;gck_sigs.json
+56 45 52 53 49 4F 4E 20;0;ctl;Visual Basic User-defined Control file;;Прочее;gck_sigs.json
+56 65 72 73 69 6F 6E 20;0;mif;MapInfo Interchange Format file;;Прочее;gck_sigs.json
+57 04 00 00 53 50 53 53;0;sct;SPSS Statistics (née Statistical Package for the Social Sciences, then Statistical Product and Service Solutions) template file;;Прочее;gck_sigs.json
+57 4D 4D 50;0;dat;Walkman MP3 container file;;Прочее;gck_sigs.json
+57 53 32 30 30 30;0;;WordStar for Windows Ver. 2 document;;Прочее;gck_sigs.json
+57 69 6E 5A 69 70;29;zip;WinZip compressed archive;Проводник Windows, 7-Zip, WinRAR;Архивы;gck_sigs.json
+57 6F 72 64 50 72 6F;0;lwp;Lotus WordPro document.;;Прочее;gck_sigs.json
+58 2D;0;eml;A commmon file extension for e-mail files. This variant is for Exchange.;;Прочее;gck_sigs.json
+58 43 50 00;0;cap;Cinco NetXRay, Network General Sniffer, and Network Associates Sniffer capture file;;Прочее;gck_sigs.json
+58 50 43 4F 4D 0A 54 79;0;xpt;XPCOM type libraries for the XPIDL compiler;;Прочее;gck_sigs.json
+58 54;0;bdr;MS Publisher border;;Прочее;gck_sigs.json
+5A 4F 4F 20;0;zoo;ZOO compressed archive;;Прочее;gck_sigs.json
+5A 57 53;0;swf;Macromedia Shockwave Flash player file (LZMA compressed, SWF 13 and later). See SWF File Format Specification.;;Прочее;gck_sigs.json
+5B 47 65 6E 65 72 61 6C;0;ecf;ay Name= MS Exchange 2007 extended configuration file;;Прочее;gck_sigs.json
+5B 4D 53 56 43;0;vcw;Microsoft Visual C++ Workbench Information File;;Прочее;gck_sigs.json
+5B 50 68 6F 6E 65 5D;0;dun;Dial-up networking file;;Прочее;gck_sigs.json
+5B 56 45 52 5D;0;;Lotus AMI Pro document;;Прочее;gck_sigs.json
+5B 56 4D 44 5D;0;vmd;VocalTec VoIP media file;;Прочее;gck_sigs.json
+5B 56 65 72 73 69 6F 6E;2;cif;(Unknown file type);;Прочее;gck_sigs.json
+5B 57 69 6E 64 6F 77 73;0;cpx;Microsoft Code Page Translation file;;Прочее;gck_sigs.json
+5B 66 6C 74 73 69 6D 2E;0;cfg;Flight Simulator Aircraft Configuration file;;Прочее;gck_sigs.json
+5B 70 6C 61 79 6C 69 73;0;pls;WinAmp Playlist file;;Прочее;gck_sigs.json
+5D FC C8 00;0;hus;Husqvarna Designer I Embroidery Machine file;;Прочее;gck_sigs.json
+5F 27 A8 89;0;jar;Jar archive;Java (java -jar), 7-Zip;Исполняемые;gck_sigs.json
+5F 43 41 53 45 5F;0;cas,cbk;EnCase case file (and backup);;Прочее;gck_sigs.json
+62 65 67 69 6E;0;;UUencoded files start with a string: begin *mode path* where *mode* is the set of permissions as used in Linux/Unix and *path* is the name given to the decod...;;Прочее;gck_sigs.json
+62 65 67 69 6E 2D 62 61;0;b64;UUencoded BASE64 file;;Прочее;gck_sigs.json
+63 61 66 66;0;caf;Apple Core Audio File;;Прочее;gck_sigs.json
+63 64 73 61 65 6E 63 72;0;dmg;Macintosh encrypted Disk image (v1);macOS, 7-Zip;Образы дисков;gck_sigs.json
+63 75 73 68 00 00 00 02;0;csh;Photoshop Custom Shape;;Прочее;gck_sigs.json
+63 78 73 70 61 72 73 65;0;vhd;Virtual PC Virtual HD image%20image%20format.asciidoc) dynamic disk header;Проводник Windows (подключить), VirtualBox;Образы дисков;gck_sigs.json
+64 00 00 00;0;;Intel PROset/Wireless Profile;;Прочее;gck_sigs.json
+64 38 3A 61 6E 6E 6F 75;0;torrent;Torrent file;;Прочее;gck_sigs.json
+64 65 78 0A;0;dex;Dalvik executable file (Android);jadx, apktool;Исполняемые;gck_sigs.json
+64 6E 73 2E;0;au;Audacity audio file;;Прочее;gck_sigs.json
+64 73 77 66 69 6C 65;0;dsw;Microsoft Visual Studio workspace file;;Прочее;gck_sigs.json
+65 6E 63 72 63 64 73 61;0;dmg;Macintosh encrypted Disk image (v2);macOS, 7-Zip;Образы дисков;gck_sigs.json
+66 49 00 00;0;shd;Windows NT printer spool file;;Прочее;gck_sigs.json
+66 4C 61 43 00 00 00 22;0;flac;Free Lossless Audio Codec file;VLC, foobar2000, AIMP;Аудио;gck_sigs.json
+67 49 00 00;0;shd;Windows 2000/XP printer spool file;;Прочее;gck_sigs.json
+68 49 00 00;0;shd;Windows Server 2003 printer spool file;;Прочее;gck_sigs.json
+68 87 08 38 76 C1 48 4E;0;vsc;Windows OS Volume Shadow Copy, index block header;;Прочее;gck_sigs.json
+6C 33 33 6C;0;dbb;Skype user data file (profile and contacts);;Прочее;gck_sigs.json
+6D 6F 6F 76;4;mov;QuickTime movie file;VLC, QuickTime;Видео;gck_sigs.json
+6D 75 6C 74 69 42 69 74;0;info;MultiBit Bitcoin wallet information file;;Прочее;gck_sigs.json
+6E 65 74 63 64 66 20;0;cdl;NetCDF (Network Common Data Form) metadata files;;Прочее;gck_sigs.json
+6F 3C;0;;Short Message Service (SMS), or text, message stored on a;;Прочее;gck_sigs.json
+6F 70 64 61 74 61 30 31;0;;1Password 4 Cloud Keychain encrypted data;;Прочее;gck_sigs.json
+72 69 66 66;0;acd;Sonic Foundry Acid Music File (Sony);;Прочее;gck_sigs.json
+72 74 73 70 3A 2F 2F;0;ram;RealMedia metafile;;Прочее;gck_sigs.json
+73 6C 68 21;0;dat;Allegro Generic Packfile Data file (compressed);;Прочее;gck_sigs.json
+73 6C 68 2E;0;dat;Allegro Generic Packfile Data file (uncompressed);;Прочее;gck_sigs.json
+73 6D 5F;0;pdb;PalmOS SuperMemo file;;Прочее;gck_sigs.json
+73 6F 6C 69 64;0;stl;ASCII STL (STereoLithography) file for 3D printing.;;Прочее;gck_sigs.json
+73 72 63 64 6F 63 69 64;0;cal;CALS raster bitmap file;;Прочее;gck_sigs.json
+73 7A 65 7A;0;pdb;PowerBASIC Debugger Symbols file;;Прочее;gck_sigs.json
+74 42 4D 50 4B 6E 57 72;60;prc;PathWay Map file, used with GPS devices;;Прочее;gck_sigs.json
+74 72 75 65 00;0;ttf;TrueType font file;Просмотр шрифтов Windows;Шрифты;gck_sigs.json
+75 73 74 61 72;257;tar;Tape Archive file (http://www.mkssoftware.com/docs/man4/tar.4.asp);7-Zip, WinRAR;Архивы;gck_sigs.json
+76 32 30 30 33 2E 31 30;0;flt;Qimage filter;;Прочее;gck_sigs.json
+78 01 73 0D 62 62 60;0;dmg;Mac OS X Disk Copy Disk Image file;macOS, 7-Zip;Образы дисков;gck_sigs.json
+7A 62 65 78;0;info;ZoomBrowser Image Index file (ZbThumbnal.info);;Прочее;gck_sigs.json
+7B 0D 0A 6F 20;0;lgc,lgd;Windows application log;;Прочее;gck_sigs.json
+7B 22 75 72 6C 22 3A 20;0;gdoc;Google Drive Document link Google Drive Drawing link;;Прочее;gck_sigs.json
+7B 44 52 4D 50 44 4B 7D;0;drmx,drmz;Drumlin Fully Secure PDF file. These files use a proprietary format that requires the Javelin PDF Reader to be viewed and a unique authorization code. DRMZ f...;;Прочее;gck_sigs.json
+7B 5C 70 77 69;0;pwi;Microsoft Windows Mobile personal note file;;Прочее;gck_sigs.json
+7B 5C 72 74 66;0;rtf;Rich text format word processing file;WordPad, Word, LibreOffice;Документы;gck_sigs.json
+7C 4B C3 74 E1 C8 53 A4;0;csd;Huskygram, Poem, or Singer embroidery design file;;Прочее;gck_sigs.json
+7E 42 4B 00;0;psp;Corel Paint Shop Pro image file;;Прочее;gck_sigs.json
+7E 45 53 44 77 F6 85 3E;0;esd;¿jÒ.Easy Easy Street Draw diagram file;;Прочее;gck_sigs.json
+7E 74 2C 01 50 70 02 4D;0;img;Reportedly a proprietary recording system, possibly a Digital Watchdog DW-TP-500G unit.;;Прочее;gck_sigs.json
+80 00;0;adx;ADX) lossy compressed audio file;;Прочее;gck_sigs.json
+81 32 84 C1 85 05 D0 11;0;wab;Outlook Express address book (Win95);;Прочее;gck_sigs.json
+81 CD AB;0;wpf;WordPerfect text file;;Прочее;gck_sigs.json
+86 DD 6?;0;;†Ý{lower_case letter} Possibly, maybe, might be a fragment of an Ethernet frame carrying an IPv6 packet. See Hints About Looking for Network Packet Fragments.;;Прочее;gck_sigs.json
+8A 01 09 00 00 00 E1 08;0;aw;MS Answer Wizard file;;Прочее;gck_sigs.json
+91 33 48 46;0;hap;Hamarsoft HAP 3.x compressed archive;;Прочее;gck_sigs.json
+95 00;0;skr;PGP secret keyring file;;Прочее;gck_sigs.json
+97 4A 42 32 0D 0A 1A 0A;0;;JBIG2 image file;;Прочее;gck_sigs.json
+99 01;0;pkr;PGP public keyring file;;Прочее;gck_sigs.json
+9C CB CB 8D 13 75 D2 11;0;wab;Outlook address file;;Прочее;gck_sigs.json
+A0 46 1D F0;512;ppt;PowerPoint presentation subheader (MS Office);Microsoft PowerPoint, LibreOffice Impress;Документы;gck_sigs.json
+A1 B2 CD 34;0;;Extended tcpdump (libpcap) capture file (Linux/Unix);;Прочее;gck_sigs.json
+A3 DE B0;0;hed;HighEdit document;;Прочее;gck_sigs.json
+A9 0D 00 00 00 00 00 00;0;dat;Access Data FTK evidence file;;Прочее;gck_sigs.json
+AB 4B 54 58 20 31 31 BB;0;ktx;Khronos texture file for OpenGL and OpenGL ES applications;;Прочее;gck_sigs.json
+AC 9E BD 8F 00 00;0;qdf;Quicken data file;;Прочее;gck_sigs.json
+B0 4D 46 43;0;pwl;Windows 95 password file;;Прочее;gck_sigs.json
+B1 68 DE 3A;0;dcx;Graphics Multipage PCX bitmap file;;Прочее;gck_sigs.json
+B4 6E 68 44;0;tib;Acronis True Image file (early versions);;Прочее;gck_sigs.json
+B5 A2 B0 B3 B3 B0 A5 B5;0;cal;Windows calendar file;;Прочее;gck_sigs.json
+B8 C9 0C 00;0;ins;InstallShield Script;;Прочее;gck_sigs.json
+BE 00 00 00 AB 00 00 00;0;wri;MS Write file;;Прочее;gck_sigs.json
+BE BA FE CA 0F 50 61 6C;0;dat;mSG Data Palm Desktop DateBook file;;Прочее;gck_sigs.json
+C3 AB CD AB;0;acs;MS Agent Character file;;Прочее;gck_sigs.json
+C5 D0 D3 C6;0;eps;Adobe encapsulated PostScript file;;Прочее;gck_sigs.json
+C8 00 79 00;0;lbk;Jeppesen FliteLog file;;Прочее;gck_sigs.json
+CC 52 33 FC E9 2C 18 48;0;nbu;Nokia phone backup file;;Прочее;gck_sigs.json
+CD 20 AA AA 02 00 00 00;0;;Norton Anti-Virus quarantined virus file;;Прочее;gck_sigs.json
+CE 24 B9 A2 20 00 00 00;0;tib;Acronis True Image file (current versions);;Прочее;gck_sigs.json
+CE CE CE CE;0;jceks;Java Cryptography Extension keystore file;;Прочее;gck_sigs.json
+CF 11 E0 A1 B1 1A E1 00;0;doc;Perfect Office document [Note similarity to MS Office header, below];Microsoft Word, LibreOffice Writer;Документы;gck_sigs.json
+CF AD 12 FE;0;dbx;Outlook Express e-mail folder;;Прочее;gck_sigs.json
+D2 0A 00 00;0;ftr;GN Nettest WinPharoah filter file;;Прочее;gck_sigs.json
+D4 2A;0;arl,aut;AOL history (ARL) and typed URL (AUT) files;;Прочее;gck_sigs.json
+DB A5 2D 00;0;doc;Word 2.0 file;Microsoft Word, LibreOffice Writer;Документы;gck_sigs.json
+DC DC;0;cpl;Corel color palette file;;Прочее;gck_sigs.json
+DC FE;0;efx;eFax file format;;Прочее;gck_sigs.json
+E3 10 00 01 00 00 00 00;0;info;Amiga Icon file;;Прочее;gck_sigs.json
+E3 82 85 96;0;pwl;Windows 98 password file;;Прочее;gck_sigs.json
+E4 52 5C 7B 8C D8 A7 4D;0;one;Microsoft OneNote note;;Прочее;gck_sigs.json
+EB 3C 90 2A;0;img;GEM Raster file;;Прочее;gck_sigs.json
+EB 52 90 2D 46 56 45 2D;0;;Header of boot sector in BitLocker protected volume (Vista);;Прочее;gck_sigs.json
+EB 58 90 2D 46 56 45 2D;0;;Header of boot sector in BitLocker protected volume (Windows 7);;Прочее;gck_sigs.json
+EC A5 C1 00;512;doc;Word document subheader (MS Office);Microsoft Word, LibreOffice Writer;Документы;gck_sigs.json
+F9 BE B4 D9;0;dat;Bitcoin-Qt blockchain block file;;Прочее;gck_sigs.json
+FD FF FF FF 02;512;pub;MS Publisher file subheader;;Прочее;gck_sigs.json
+FD FF FF FF 04;512;msg;Microsoft Outlook/Exchange Message QuickBooks Portable Company File Visual Studio Solution User Options subheader (MS Office);;Прочее;gck_sigs.json
+FD FF FF FF 20 00 00 00;512;opt;Developer Studio File Workspace Options subheader (MS Office) Excel spreadsheet subheader (MS Office);;Прочее;gck_sigs.json
+FD FF FF FF ?? ?? ?? ?? ?? ?? ?? ?? 04 00 00 00;512;;Thumbs.db subheader (MS Office);;Прочее;gck_sigs.json
+FE EF;0;gho,ghs;Symantex Ghost image file;;Прочее;gck_sigs.json
+FF 00 02 00 04 04 05 54;0;wks;Works for Windows spreadsheet file;;Прочее;gck_sigs.json
+FF 46 4F 4E 54;0;cpi;Windows international code page;;Прочее;gck_sigs.json
+FF 4B 45 59 42 20 20 20;0;sys;Keyboard driver file;;Исполняемые;gck_sigs.json
+FF 57 50 43;0;wp,wpd,wpg,wpp,wp5,wp6;WordPerfect text and graphics file;;Прочее;gck_sigs.json
+FF D8;0;jpe,jpeg,jpg;Generic JPEG Image file;Просмотр фотографий Windows, Photoshop;Изображения;gck_sigs.json
+FF D8 FF E1 ?? ?? 45 78;0;jpg;Digital camera JPG using Exchangeable Image File Format (EXIF) See "Using Extended File Information (EXIF) File Headers in Digital Evidence Analysis" (P. Alv...;Просмотр фотографий Windows, Photoshop;Изображения;gck_sigs.json
+FF D8 FF E8 ?? ?? 53 50;0;jpg;Still Picture Interchange File Format (SPIFF);Просмотр фотографий Windows, Photoshop;Изображения;gck_sigs.json
+FF E?;0;mpeg,mpg,mp3;MPEG audio file frame synch pattern;VLC, Проигрыватель Windows Media;Видео;gck_sigs.json
+FF F1;0;aac;MPEG-4 Advanced Audio Coding (AAC) Low Complexity (LC) audio file;;Аудио;gck_sigs.json
+FF F9;0;aac;MPEG-2 Advanced Audio Coding (AAC) Low Complexity (LC) audio file;;Аудио;gck_sigs.json
+FF FF FF FF;0;sys;DOS system driver;;Исполняемые;gck_sigs.json

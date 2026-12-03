@@ -1,0 +1,28 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=SignatureInspector.chm
+Contents file=toc.hhc
+Index file=index.hhk
+Default topic=index.html
+Display compile progress=No
+Language=0x419 Russian
+Title=Справка — Определитель формата файла
+Full-text search=Yes
+Default window=main
+
+[WINDOWS]
+main="Справка — Определитель формата файла","toc.hhc","index.hhk","index.html","index.html",,,,,0x23520,,0x387e,,,,,,,,0
+
+[FILES]
+index.html
+quickstart.html
+result.html
+detection.html
+database.html
+extensions.html
+cli.html
+limits.html
+faq.html
+about.html
+style.css
+logo.png

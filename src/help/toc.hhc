@@ -1,0 +1,63 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<META NAME="GENERATOR" Content="Microsoft HTML Help Workshop">
+<TITLE>Оглавление</TITLE>
+</HEAD>
+<BODY>
+<OBJECT type="text/site properties">
+    <PARAM NAME="ImageType" VALUE="Folder">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="Обзор">
+    <PARAM NAME="Local" VALUE="index.html">
+    </OBJECT>
+<UL>
+    <LI><OBJECT type="text/sitemap">
+        <PARAM NAME="Name" VALUE="Быстрый старт">
+        <PARAM NAME="Local" VALUE="quickstart.html">
+        </OBJECT>
+    <LI><OBJECT type="text/sitemap">
+        <PARAM NAME="Name" VALUE="Карточка результата">
+        <PARAM NAME="Local" VALUE="result.html">
+        </OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="Как это работает">
+    <PARAM NAME="Local" VALUE="detection.html">
+    </OBJECT>
+<UL>
+    <LI><OBJECT type="text/sitemap">
+        <PARAM NAME="Name" VALUE="Как определяется формат">
+        <PARAM NAME="Local" VALUE="detection.html">
+        </OBJECT>
+    <LI><OBJECT type="text/sitemap">
+        <PARAM NAME="Name" VALUE="Расширения и предупреждения">
+        <PARAM NAME="Local" VALUE="extensions.html">
+        </OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="База сигнатур">
+    <PARAM NAME="Local" VALUE="database.html">
+    </OBJECT>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="Командная строка">
+    <PARAM NAME="Local" VALUE="cli.html">
+    </OBJECT>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="Ограничения">
+    <PARAM NAME="Local" VALUE="limits.html">
+    </OBJECT>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="Частые вопросы">
+    <PARAM NAME="Local" VALUE="faq.html">
+    </OBJECT>
+<LI><OBJECT type="text/sitemap">
+    <PARAM NAME="Name" VALUE="О программе">
+    <PARAM NAME="Local" VALUE="about.html">
+    </OBJECT>
+</UL>
+</BODY>
+</HTML>

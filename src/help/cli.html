@@ -1,0 +1,35 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD>
+<META http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<TITLE>Командная строка</TITLE>
+<LINK rel="stylesheet" href="style.css">
+</HEAD>
+<BODY>
+<H1>Командная строка</H1>
+
+<P>Программа принимает путь к файлу — окно сразу откроется с готовым результатом.</P>
+<PRE>SignatureInspector.exe "C:\Downloads\photo.jpg"</PRE>
+
+<H2>Пакетный режим</H2>
+<P>Ключ <CODE>--dump</CODE> определяет файл без показа окна и записывает отчёт в текстовый
+файл в кодировке UTF-8:</P>
+<PRE>SignatureInspector.exe --dump "C:\files\data.bin" "C:\temp\report.txt"</PRE>
+
+<P>Это удобно, чтобы проверить сразу много файлов:</P>
+<PRE>for %f in (C:\files\*) do (
+    SignatureInspector.exe --dump "%f" "C:\temp\%~nf.txt"
+)</PRE>
+
+<H2>Код возврата</H2>
+<P>В режиме <CODE>--dump</CODE> программа завершается с кодом 0, если файл удалось прочитать.
+Если файл недоступен, отчёт содержит причину, а запуск окна не происходит.</P>
+
+<H2>Содержимое отчёта</H2>
+<P>Текстовый отчёт повторяет карточку результата: имя и путь, размер, формат, категория,
+уверенность, сигнатура и смещение, расширения, программы для открытия, предупреждение,
+другие совпадения и hex-дамп первых 64 байт.</P>
+
+<DIV class="note">Пути с пробелами берите в кавычки — так же, как в примерах выше.</DIV>
+</BODY>
+</HTML>
