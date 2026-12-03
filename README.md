@@ -78,6 +78,16 @@ docs/                 скриншоты
 2. Выполните `python src/research/build_db.py` — обновятся `signatures_db.h` и `signatures.csv`.
 3. Пересоберите программу.
 
+## Источники
+
+База сигнатур собрана из открытых таблиц и выверена вручную:
+
+- [List of file signatures — Wikipedia](https://en.wikipedia.org/wiki/List_of_file_signatures)
+- [GCK's File Signatures Table — Gary Kessler](https://www.garykessler.net/library/file_sigs_GCK_latest.html)
+- [File Signature Database — SEARCH](https://filesig.search.org/)
+
+Описания форматов, категории и списки программ написаны для проекта; тексты источников не копировались. Сами сигнатуры — фактические данные (последовательности байт).
+
 ## Версия
 
 1.0.0
