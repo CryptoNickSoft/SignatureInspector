@@ -40,6 +40,10 @@ D7 CD C6 9A;0;wmf;Метафайл Windows (WMF, placeable);Просмотр ф�
 01 00 09 00 00 03;0;wmf;Метафайл Windows (WMF);Просмотр фотографий Windows, Word, LibreOffice;Изображения;curated
 20 45 4D 46;40;emf;Расширенный метафайл Windows (EMF);Просмотр фотографий Windows, Word, LibreOffice;Изображения;curated
 50 36;0;ppm;Изображение Netpbm (PPM, P6);GIMP, IrfanView, XnView;Изображения;curated
+8A 4D 4E 47 0D 0A 1A 0A;0;mng;MNG-изображение (анимированный PNG);XnView, IrfanView, GIMP;Изображения;curated
+50 44 4E 33;0;pdn;Изображение Paint.NET;Paint.NET;Изображения;curated
+49 49 1A 00 00 00 48 45 41 50 43 43 44 52;0;crw;Фотоаппаратный RAW Canon (CRW);Canon DPP, darktable, Adobe Lightroom;Изображения;curated
+46 55 4A 49 46 49 4C 4D 43 43 44 2D 52 41 57;0;raf;Фотоаппаратный RAW Fujifilm (RAF);Adobe Lightroom, Fujifilm X RAW Studio;Изображения;curated
 49 44 33;0;mp3;Аудио MP3 с тегом ID3v2;Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
 FF FB;0;mp3;Аудио MP3 (MPEG-1 Layer III);Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
 FF F3;0;mp3;Аудио MP3 (MPEG-2 Layer III);Проигрыватель Windows Media, VLC, AIMP;Аудио;curated
@@ -63,6 +67,7 @@ FF F2;0;mp3;Аудио MP3 (MPEG-2.5 Layer III);Проигрыватель Windo
 00 00 01 B3;0;mpg,mpeg;Видео MPEG-1/2 (поток);VLC, Проигрыватель Windows Media;Видео;curated
 46 4C 56 01;0;flv;Видео Flash Video (FLV);VLC, mpv, ffmpeg;Видео;curated
 2E 52 4D 46;0;rm,rmvb;Видео RealMedia;VLC, RealPlayer;Видео;curated
+52 49 46 58;0;rif,riff;Контейнер RIFF big-endian (RIFX);VLC, ffmpeg, libreshockwave;Видео;curated
 30 26 B2 75 8E 66 CF 11 A6 D9 00 AA 00 62 CE 6C;0;asf,wma,wmv;Медиафайл Windows Media (ASF/WMA/WMV);Проигрыватель Windows Media, VLC;Видео;curated
 00 00 00 18 66 74 79 70;0;mp4,m4v,mov;Видеоформат ISO Base Media (MP4/MOV);VLC, Проигрыватель Windows Media, QuickTime;Видео;curated
 66 74 79 70 6D 70 34 32;4;mp4,m4v;Видео MP4 (brand mp42);VLC, Проигрыватель Windows Media;Видео;curated
@@ -76,6 +81,9 @@ FF F2;0;mp3;Аудио MP3 (MPEG-2.5 Layer III);Проигрыватель Windo
 66 74 79 70 33 67 70;4;3gp,3g2;Видео 3GPP (3GP);VLC, Проигрыватель Windows Media;Видео;curated
 4D 4C 56 49;0;mlv;Видео Magic Lantern (MLV);mlvfs, ffmpeg;Видео;curated
 25 50 44 46 2D;0;pdf;PDF-документ;Adobe Acrobat Reader, браузер, SumatraPDF;Документы;curated
+0A 25 50 44 46 2D;0;pdf;PDF-документ (Unicode/Unix);Adobe Acrobat Reader, браузер, SumatraPDF;Документы;curated
+EF BB BF 25 50 44 46 2D;0;pdf;PDF-документ (с BOM UTF-8);Adobe Acrobat Reader, браузер, SumatraPDF;Документы;curated
+25 46 44 46 2D;0;fdf;Adobe FDF (форма данных PDF);Adobe Acrobat;Документы;curated
 D0 CF 11 E0 A1 B1 1A E1;0;doc,xls,ppt,msi,msg,vsd,mdb;Контейнер OLE2 (документы Microsoft Office до 2007, MSI, MSG);Microsoft Office, LibreOffice, 7-Zip (просмотр);Документы;curated
 7B 5C 72 74 66 31;0;rtf;Документ RTF (Rich Text Format);WordPad, Microsoft Word, LibreOffice;Документы;curated
 49 54 53 46 03 00 00 00 60 00 00 00;0;chm;Справка Windows (CHM);hh.exe (Проводник), SumatraPDF;Документы;curated
@@ -98,6 +106,8 @@ D0 CF 11 E0 A1 B1 1A E1;0;doc,xls,ppt,msi,msg,vsd,mdb;Контейнер OLE2 (�
 37 7A BC AF 27 1C;0;7z;Архив 7-Zip;7-Zip, WinRAR;Архивы;curated
 1F 8B 08;0;gz,tgz;Сжатие GZIP (часто tar.gz);7-Zip, WinRAR, gzip;Архивы;curated
 42 5A 68;0;bz2,tbz2;Сжатие bzip2;7-Zip, WinRAR;Архивы;curated
+42 5A 30;0;bz;Сжатие bzip (старый формат);7-Zip, bzip;Архивы;curated
+89 4C 5A 4F 00 0D 0A 1A 0A;0;lzo,lzop;Сжатие lzop (LZO);lzop, 7-Zip, tar --lzop;Архивы;curated
 FD 37 7A 58 5A 00;0;xz,txz;Сжатие XZ (LZMA2);7-Zip, WinRAR, xz;Архивы;curated
 28 B5 2F FD;0;zst,zstd;Сжатие Zstandard;7-Zip (19+), zstd;Архивы;curated
 04 22 4D 18;0;lz4;Сжатие LZ4 (frame);7-Zip, lz4;Архивы;curated
@@ -109,6 +119,8 @@ FD 37 7A 58 5A 00;0;xz,txz;Сжатие XZ (LZMA2);7-Zip, WinRAR, xz;Архив�
 75 73 74 61 72 20 20 00;257;tar;Архив TAR (GNU);7-Zip, WinRAR, tar;Архивы;curated
 1F 9D;0;z;Сжатие compress (LZW);7-Zip, gzip;Архивы;curated
 1F A0;0;lzh;Сжатие LZH (LHA);7-Zip, WinRAR;Архивы;curated
+4D 50 51 1A;0;mpq;Архив MoPaQ (MPQ, игры Blizzard);MPQ Editor, Ladik's MPQ Editor, StormLib;Архивы;curated
+4D 50 51 1B;0;mpq;Архив MoPaQ с пользовательскими данными (MPQ, Blizzard);MPQ Editor, StormLib;Архивы;curated
 2D 6C 68;2;lzh;Архив LHA;7-Zip, WinRAR;Архивы;curated
 30 37 30 37 30 31;0;cpio;Архив cpio (new ASCII);7-Zip, cpio;Архивы;curated
 30 37 30 37 30 32;0;cpio;Архив cpio (crc);7-Zip, cpio;Архивы;curated
@@ -163,6 +175,9 @@ AC ED 00 05;0;ser;Сериализованный объект Java;Java (ObjectI
 74 74 63 66;0;ttc;Коллекция шрифтов TrueType (TTC);Просмотр шрифтов Windows;Шрифты;curated
 74 72 75 65;0;ttf;Шрифт TrueType (Mac);Просмотр шрифтов Windows;Шрифты;curated
 74 79 70 31;0;dfont;Шрифт Type 1 (Mac dfont);FontForge;Шрифты;curated
+25 21 50 53 2D 41 64 6F 62 65 46 6F 6E 74 2D 31 2E 30;0;pfa;Шрифт PostScript Type 1 (PFA, текстовый);Ghostscript, Администратор шрифтов;Шрифты;curated
+25 21 46 6F 6E 74 54 79 70 65 31;0;pfb;Шрифт PostScript Type 1 (PFB, бинарный);Ghostscript, Администратор шрифтов;Шрифты;curated
+50 46 52 31;0;pfr;Шрифт Portable Font Resource (PFR);Bitstream Font Fusion, Ghostscript;Шрифты;curated
 77 4F 46 46;0;woff;Веб-шрифт WOFF;Браузер;Шрифты;curated
 77 4F 46 32;0;woff2;Веб-шрифт WOFF2;Браузер;Шрифты;curated
 80 01;0;pfb;Шрифт Type 1 (PFB);FontForge, Adobe Type Manager;Шрифты;curated
@@ -188,6 +203,9 @@ E2 E1 F5 E0;1024;img;Файловая система EROFS (Android /system, rea
 45 46 49 20 50 41 52 54;512;img;Таблица разделов GPT (image с EFI PART);fdisk, parted, gdisk, 7-Zip;Образы дисков;curated
 53 EF;1080;img,ext2,ext3,ext4;Файловая система ext2/ext3/ext4 (Android data/system);7-Zip, Linux (mount), WSL;Образы дисков;curated
 4E 54 46 53 20 20 20 20;3;img,ntfs,bin;Раздел NTFS (Windows, загрузочный сектор);Проводник Windows, 7-Zip, Linux (ntfs-3g);Образы дисков;curated
+45 58 46 41 54 20 20 20;3;img,exfat;Файловая система exFAT (флешки, SDXC, большой объём);Проводник Windows, macOS, Linux (exfat-fuse);Образы дисков;curated
+4E 58 53 42;0;img,apfs;Файловая система APFS (Apple, суперблок контейнера NXSB);macOS (дисковая утилита), 7-Zip;Образы дисков;curated
+00 00 00 52 65 46 53;0;img,refs;Файловая система ReFS (Windows, серверные тома);Windows Server, Storage Spaces;Образы дисков;curated
 41 4D 4C 5F;0;dtb,img;Образ DTB-раздела Amlogic (_aml_dtb);Amlogic customization tool, amlogic burn tools;Образы дисков;curated
 A9 AA DE CC;0;img,logo;Образ логотипа/ресурса Amlogic (заголовок раздела);Amlogic USB Burning Tool, amlogic burn tools;Образы дисков;curated
 41 4D 4C 5F 52 45 53 21;8;img,resource;Ресурсный образ Amlogic (resource.img, AML_RES!);Amlogic customization tool, amlogic burn tools;Образы дисков;curated
@@ -228,11 +246,14 @@ FE FF;0;txt;Текст в UTF-16 BE (с BOM);Блокнот, редактор к
 47 53 52 2D 31 35 34 31;0;g64;Образ дискеты Commodore 64 (G64);эмуляторы C64 (VICE);Игры;curated
 4E 45 53 1A;0;nes;ROM игровой приставки NES;эмуляторы NES (FCEUX, Mesen);Игры;curated
 49 57 41 44;0;wad;Игровой архив WAD (Doom);GZDoom, Chocolate Doom;Игры;curated
+4D 58 4C 48;0;lh;MemoryEx Lua Header (прекомпилированный скрипт для AMS8);Imagine MemoryEx LH, MemoryEx Action Plugin;Прочее;curated
 43 57 53;0;swf;Flash-ролик (сжатый);Ruffle, Flash Player Projector;Прочее;curated
 46 57 53;0;swf;Flash-ролик (несжатый);Ruffle, Flash Player Projector;Прочее;curated
 54 44 46 24;0;tdf;Файл Telegram Desktop;Telegram Desktop;Прочее;curated
 54 44 45 46;0;tdef;Зашифрованный файл Telegram Desktop;Telegram Desktop;Прочее;curated
 41 43 31 30;0;dwg;Чертёж AutoCAD (DWG);AutoCAD, DWG TrueView, LibreCAD;Прочее;curated
+41 43 31 30 33 35;0;dwg;Чертёж AutoCAD 2021 (DWG);AutoCAD 2021+, DWG TrueView;Прочее;curated
+50 43 42 4E 45 57 2D 4C 69 62 4D 6F 64 75 6C 65 2D 56 31;0;kicad_mod;Модуль/посадочное место KiCad (footprint);KiCad (PCB Editor);Прочее;curated
 30 0D 0A 53 45 43 54 49 4F 4E;0;dxf;Чертёж AutoCAD (DXF, ASCII);AutoCAD, LibreCAD, Inkscape;Прочее;curated
 30 0A 53 45 43 54 49 4F 4E;0;dxf;Чертёж AutoCAD (DXF, ASCII);AutoCAD, LibreCAD, Inkscape;Прочее;curated
 66 74 79 70;4;mp4,mov,m4a,heic;Медиаконтейнер ISO Base Media (MP4/MOV/HEIF);VLC, Проигрыватель Windows Media;Видео;curated
@@ -353,9 +374,7 @@ C0 3B 39 98;0;;Linux EXT3/EXT4 jbd2 filesystem Journal;;Прочее;wiki_sigs.j
 45 56 46 32;0;ex01;EnCase EWF version 2 format;;Прочее;wiki_sigs.json
 45 56 46;0;e01;EnCase EWF version 1 format;EnCase, FTK Imager, Autopsy;Образы дисков;wiki_sigs.json
 51 46 49;0;qcow;qcow file format;;Прочее;wiki_sigs.json
-52 49 46 58 ?? ?? ?? ?? 46 47 44 4D;0;dcr;Adobe Shockwave;;Прочее;wiki_sigs.json
 58 46 49 52 ?? ?? ?? ?? 4D 44 47 46;0;dir,dxr,drx;Macromedia Director file format;;Прочее;wiki_sigs.json
-52 49 46 58 ?? ?? ?? ?? 4D 56 39 33;0;dir,dxr,drx;Macromedia Director file format;;Прочее;wiki_sigs.json
 58 46 49 52 ?? ?? ?? ?? 33 39 56 4D;0;flv;Flash Video file;VLC, mpv;Видео;wiki_sigs.json
 46 4C 56;0;flv;Flash Video file;VLC, mpv;Видео;wiki_sigs.json
 3C 3C 3C 20 4F 72 61 63 6C 65 20 56 4D 20 56 69 72 74 75 61 6C 42 6F 78 20 44 69 73 6B 20 49 6D 61 67 65 20 3E 3E 3E;0;vdi;VirtualBox Virtual Hard Disk file format;;Прочее;wiki_sigs.json
@@ -632,7 +651,6 @@ E0 01 00 EA;0;;Ion (serialization format) binary encoding;;Прочее;wiki_sig
 50 41 47 45 44 55 36 34;0;dmp;Windows 64-bit memory dump;;Прочее;gck_sigs.json
 50 41 47 45 44 55 4D 50;0;dmp;Windows memory dump;;Прочее;gck_sigs.json
 50 41 58;0;pax;PAX password protected bitmap;;Прочее;gck_sigs.json
-50 44 4E 33;0;pdn;Paint.NET image (v3);;Прочее;gck_sigs.json
 50 45 53 54;0;dat;PestPatrol data/scan strings;;Прочее;gck_sigs.json
 50 47 50 64 4D 41 49 4E;0;pgd;PGP disk image;;Прочее;gck_sigs.json
 50 49 43 54 00 08;0;img;ADEX Corp. ChromaGraph Graphics Card Bitmap Graphic file;;Прочее;gck_sigs.json
