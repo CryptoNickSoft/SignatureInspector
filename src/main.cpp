@@ -1459,19 +1459,21 @@ static LRESULT CALLBACK DbHeaderProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) 
         SetBkMode(dc, TRANSPARENT);
         SetTextColor(dc, RGB(txt.GetR(), txt.GetG(), txt.GetB()));
         int x = 0;
-        for (int i = 0; i < g_dbColCount; ++i) {
+        for (int i = 0; i < g_dbColCount && x < rc.right; ++i) {
             int cw = g_dbWidths[i];
+            if (cw <= 0) cw = 60;
             if (x + cw > rc.right) cw = rc.right - x;     // не вылезать за край
+            if (cw <= 0) break;
             RECT cr{ x, rc.top, x + cw, rc.bottom };
-            RECT tr{ x + 8, rc.top, x + cw - 4, rc.bottom };
-            DrawTextW(dc, g_dbHeads[i], -1, &tr, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+            RECT tr{ x + 8, rc.top, x + cw - 8, rc.bottom };
+            if (tr.right > tr.left + 4) {
+                DrawTextW(dc, g_dbHeads[i], -1, &tr, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+            }
             if (i == 0 && cr.right < rc.right) {          // разделитель после первой колонки
-                SetBkMode(dc, OPAQUE);
-                HBRUSH lb = CreateSolidBrush(RGB(C_BORDER.GetR(), C_BORDER.GetG(), C_BORDER.GetB()));
                 RECT lr{ cr.right - 1, cr.top, cr.right, cr.bottom };
+                HBRUSH lb = CreateSolidBrush(RGB(C_BORDER.GetR(), C_BORDER.GetG(), C_BORDER.GetB()));
                 FillRect(dc, &lr, lb);
                 DeleteObject(lb);
-                SetBkMode(dc, TRANSPARENT);
             }
             x += cw;
         }
