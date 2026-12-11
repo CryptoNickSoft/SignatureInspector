@@ -1430,74 +1430,16 @@ static HWND g_dbWnd = nullptr, g_dbEdit = nullptr, g_dbList = nullptr;
 static HFONT g_uiFont = nullptr, g_monoFont = nullptr;
 static HBRUSH g_dbBgBrush = nullptr, g_fieldBrush = nullptr;
 
-// ─────────────── собственная отрисовка заголовка таблицы баз ───────────────
-// Заголовок ListView на Windows 11 плохо поддаётся теме (рисует белым текстом
-// или белым фоном). Красим его вручную через подкласс: фон и текст по палитре.
+// ─────────────── собственный заголовок таблицы баз ───────────────
+// Заголовок красится системной тёмной темой DarkMode_Explorer (без подкласса:
+// подкласс/перекрытие отрисовки давали повреждение кучи 0xc0000374 на x86).
+
+// --------------- настройка темы таблицы базы ---------------
+#ifndef HDS_OWNERDRAWDRAW
+#define HDS_OWNERDRAWDRAW 0x00000004
+#endif
 static const wchar_t* g_dbHeads[] = { L"Сигнатура (hex)", L"Описание", L"Расширения", L"Смещение", L"Категория" };
-static int  g_dbWidths[] = { 200, 330, 170, 80, 150 };
-static int  g_dbColCount = 5;
-static bool g_headerSubclassed = false;
-static WNDPROC g_oldHeaderProc = nullptr;
-
-static LRESULT CALLBACK DbHeaderProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
-    switch (msg) {
-    case WM_ERASEBKGND:
-        return 1;                                  // фон рисуем в WM_PAINT
-    case WM_PAINT: {
-        PAINTSTRUCT ps;
-        HDC dc = BeginPaint(hwnd, &ps);
-        RECT rc; GetClientRect(hwnd, &rc);
-        Color bg  = g_dark ? Color(255, 35, 39, 48) : Color(255, 243, 245, 248);
-        Color txt = g_dark ? Color(255, 216, 219, 224) : Color(255, 60, 66, 78);
-        HBRUSH bb = CreateSolidBrush(RGB(bg.GetR(), bg.GetG(), bg.GetB()));
-        FillRect(dc, &rc, bb);
-        DeleteObject(bb);
-        int total = 0;
-        for (int i = 0; i < g_dbColCount; ++i) total += g_dbWidths[i];
-        if (total <= 0) total = 1;
-        HFONT oldf = (HFONT)SelectObject(dc, g_uiFont ? g_uiFont : GetStockObject(DEFAULT_GUI_FONT));
-        SetBkMode(dc, TRANSPARENT);
-        SetTextColor(dc, RGB(txt.GetR(), txt.GetG(), txt.GetB()));
-        int x = 0;
-        for (int i = 0; i < g_dbColCount && x < rc.right; ++i) {
-            int cw = g_dbWidths[i];
-            if (cw <= 0) cw = 60;
-            if (x + cw > rc.right) cw = rc.right - x;     // не вылезать за край
-            if (cw <= 0) break;
-            RECT cr{ x, rc.top, x + cw, rc.bottom };
-            RECT tr{ x + 8, rc.top, x + cw - 8, rc.bottom };
-            if (tr.right > tr.left + 4) {
-                DrawTextW(dc, g_dbHeads[i], -1, &tr, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
-            }
-            if (i == 0 && cr.right < rc.right) {          // разделитель после первой колонки
-                RECT lr{ cr.right - 1, cr.top, cr.right, cr.bottom };
-                HBRUSH lb = CreateSolidBrush(RGB(C_BORDER.GetR(), C_BORDER.GetG(), C_BORDER.GetB()));
-                FillRect(dc, &lr, lb);
-                DeleteObject(lb);
-            }
-            x += cw;
-        }
-        SelectObject(dc, oldf);
-        EndPaint(hwnd, &ps);
-        return 0;
-    }
-    }
-    return DefSubclassProc(hwnd, msg, wp, lp);
-}
-
-static void EnsureHeaderSubclass(HWND list) {
-    if (!list) return;
-    HWND hdr = ListView_GetHeader(list);
-    if (!hdr) return;
-    if (!g_headerSubclassed) {
-        SetWindowSubclass(hdr, (SUBCLASSPROC)DbHeaderProc, 1, 0);
-        g_oldHeaderProc = (WNDPROC)GetWindowLongPtrW(hdr, GWLP_WNDPROC);
-        g_headerSubclassed = true;
-    }
-    // убираем системную тему, чтобы наш WM_PAINT был единственным отрисовщиком
-    SetWindowTheme(hdr, L"", nullptr);
-    InvalidateRect(hdr, nullptr, TRUE);
-}
+static const int g_dbWidths[] = { 200, 330, 170, 80, 150 };
 
 static void UpdateDbTheme() {
     if (g_dbBgBrush) { DeleteObject(g_dbBgBrush); g_dbBgBrush = nullptr; }
@@ -1510,7 +1452,12 @@ static void UpdateDbTheme() {
         Color listText = g_dark ? C_MUTED : C_TEXT;
         ListView_SetTextColor(g_dbList, RGB(listText.GetR(), listText.GetG(), listText.GetB()));
         SetWindowTheme(g_dbList, g_dark ? L"DarkMode_Explorer" : L"Explorer", nullptr);
-        EnsureHeaderSubclass(g_dbList);   // перекрашивает заголовок по палитре
+        HWND hdr = ListView_GetHeader(g_dbList);
+        if (hdr) {
+            // скрываем системный заголовок — его рисуем сами в WM_PAINT окна базы
+            SetWindowLongPtrW(hdr, GWL_STYLE, GetWindowLongPtrW(hdr, GWL_STYLE) | HDS_HIDDEN);
+            InvalidateRect(hdr, nullptr, TRUE);
+        }
         InvalidateRect(g_dbList, nullptr, TRUE);
     }
     if (g_dbEdit) {
@@ -1561,14 +1508,18 @@ static LRESULT CALLBACK DbProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
                                    10, 44, 800, 500, hwnd, (HMENU)101, nullptr, nullptr);
         ListView_SetExtendedListViewStyle(g_dbList, LVS_EX_FULLROWSELECT | LVS_EX_DOUBLEBUFFER | LVS_EX_GRIDLINES);
         SendMessageW(g_dbList, WM_SETFONT, (WPARAM)g_uiFont, TRUE);
+        // системный заголовок ListView не поддаётся теме (всегда белый); скрываем его
+        // и рисуем собственную тёмную полосу-заголовок в WM_PAINT окна базы
+        {
+            HWND hdr0 = ListView_GetHeader(g_dbList);
+            if (hdr0) SetWindowLongPtrW(hdr0, GWL_STYLE, GetWindowLongPtrW(hdr0, GWL_STYLE) | HDS_HIDDEN);
+        }
 
         LVCOLUMNW col{};
         col.mask = LVCF_TEXT | LVCF_WIDTH | LVCF_SUBITEM;
-        const wchar_t* heads[] = { L"Сигнатура (hex)", L"Описание", L"Расширения", L"Смещение", L"Категория" };
-        int widths[] = { 200, 330, 170, 80, 150 };
         for (int i = 0; i < 5; ++i) {
-            col.pszText = (LPWSTR)heads[i];
-            col.cx = widths[i];
+            col.pszText = (LPWSTR)g_dbHeads[i];
+            col.cx = (int)g_dbWidths[i];
             col.iSubItem = i;
             ListView_InsertColumn(g_dbList, i, &col);
         }
@@ -1582,6 +1533,38 @@ static LRESULT CALLBACK DbProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         RECT r; GetClientRect(hwnd, &r);
         FillRect(dc, &r, g_dbBgBrush ? g_dbBgBrush : (HBRUSH)GetStockObject(WHITE_BRUSH));
         return 1;
+    }
+    case WM_PAINT: {
+        PAINTSTRUCT ps;
+        HDC dc = BeginPaint(hwnd, &ps);
+        RECT rc; GetClientRect(hwnd, &rc);
+        // собственная полоса-заголовок таблицы, выровненная по краям списка (отступ 10px)
+        int hLeft = 10, hRight = rc.right - 10;
+        if (hRight < hLeft) hRight = hLeft;
+        RECT hr{ hLeft, 44, hRight, 72 };
+        COLORREF bg = g_dark ? RGB(35, 39, 48) : RGB(243, 245, 248);
+        COLORREF tx = g_dark ? RGB(216, 219, 224) : RGB(60, 66, 78);
+        HBRUSH bb = CreateSolidBrush(bg);
+        FillRect(dc, &hr, bb);
+        DeleteObject(bb);
+        // рамка полосы заголовка (как у списка)
+        HBRUSH fb = CreateSolidBrush(RGB(g_dark ? 45 : 196, g_dark ? 50 : 205, g_dark ? 62 : 217));
+        FrameRect(dc, &hr, fb);
+        DeleteObject(fb);
+        HFONT oldf = (HFONT)SelectObject(dc, g_uiFont ? g_uiFont : GetStockObject(DEFAULT_GUI_FONT));
+        SetBkMode(dc, TRANSPARENT);
+        SetTextColor(dc, tx);
+        int widths[] = { 200, 330, 170, 80, 150 };
+        int x = hLeft + 8;
+        for (int i = 0; i < 5; ++i) {
+            RECT tr{ x, hr.top, x + widths[i] - 12, hr.bottom };
+            if (tr.right > hRight) tr.right = hRight;
+            DrawTextW(dc, g_dbHeads[i], -1, &tr, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+            x += widths[i];
+        }
+        SelectObject(dc, oldf);
+        EndPaint(hwnd, &ps);
+        return 0;
     }
     case WM_CTLCOLOREDIT: {
         HDC dc = (HDC)wp;
@@ -1597,7 +1580,8 @@ static LRESULT CALLBACK DbProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     case WM_SIZE: {
         int w = LOWORD(lp), h = HIWORD(lp);
         MoveWindow(g_dbEdit, 10, 10, w - 20, 26, TRUE);
-        MoveWindow(g_dbList, 10, 44, w - 20, h - 54, TRUE);
+        MoveWindow(g_dbList, 10, 74, w - 20, h - 84, TRUE);   // ниже собственной полосы-заголовка
+        InvalidateRect(hwnd, nullptr, TRUE);
         return 0;
     }
     case WM_COMMAND:
@@ -1613,30 +1597,8 @@ static LRESULT CALLBACK DbProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         mi->ptMinTrackSize.y = (LONG)std::lround(420 * g_s);
         return 0;
     }
-    case WM_NOTIFY: {
-        NMHDR* nh = (NMHDR*)lp;
-        if (g_dark && g_dbList && nh->hwndFrom == ListView_GetHeader(g_dbList) &&
-            nh->code == NM_CUSTOMDRAW) {
-            LPNMCUSTOMDRAW cd = (LPNMCUSTOMDRAW)lp;
-            HBRUSH b = CreateSolidBrush(RGB(C_CARD.GetR(), C_CARD.GetG(), C_CARD.GetB()));
-            if (cd->dwDrawStage == CDDS_PREPAINT) {
-                FillRect(cd->hdc, &cd->rc, b);
-                DeleteObject(b);
-                return CDRF_NOTIFYITEMDRAW;
-            }
-            if (cd->dwDrawStage == CDDS_ITEMPREPAINT) {
-                FillRect(cd->hdc, &cd->rc, b);
-                DeleteObject(b);
-                // мягкий светлый оттенок для читаемости на тёмном фоне (не чистый белый)
-                Color hdrText = g_dark ? Color(255, 216, 219, 224) : C_TEXT;
-                SetTextColor(cd->hdc, RGB(hdrText.GetR(), hdrText.GetG(), hdrText.GetB()));
-                SetBkColor(cd->hdc, RGB(C_CARD.GetR(), C_CARD.GetG(), C_CARD.GetB()));
-                return CDRF_NEWFONT;
-            }
-            DeleteObject(b);
-        }
+    case WM_NOTIFY:
         break;
-    }
     case WM_CLOSE:
         SaveWindowRect(L"Db", hwnd);
         ShowWindow(hwnd, SW_HIDE);
