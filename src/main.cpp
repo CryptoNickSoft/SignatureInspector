@@ -119,7 +119,9 @@ static bool g_hoverDrop = false;
 static int g_hoverBtn = -1;
 static RECT g_rcDrop{}, g_rcCard{};
 static RECT g_rcBtnOpen{}, g_rcBtnCopy{}, g_rcBtnDb{}, g_rcBtnHelp{};
+static RECT g_rcBtnTheme{};
 static std::wstring g_path;
+static std::wstring ThemeLabel();   // подпись кнопки темы (используется при отрисовке)
 static std::wstring g_error;
 static std::wstring g_helpPath;
 static bool g_helpAvailable = false;
@@ -1206,6 +1208,9 @@ static void Layout(int w, int h) {
     }
     g_rcBtnCopy = { (LONG)bx, (LONG)by, (LONG)(bx + 160 * g_s), (LONG)(by + bh) };
     g_rcBtnOpen = { (LONG)(w - m - 168 * g_s), (LONG)by, (LONG)(w - m), (LONG)(by + bh) };
+    // кнопка переключения темы — по правому краю (справа от заголовка «Определитель формата файла»)
+    float ty = 17 * g_s, th = 36 * g_s;
+    g_rcBtnTheme = { (LONG)(w - m - 146 * g_s), (LONG)ty, (LONG)(w - m), (LONG)(ty + th) };
     UpdateTooltips();
 }
 
@@ -1233,6 +1238,21 @@ static void PaintWindow(HWND hwnd) {
         DrawStr(g, L"Определитель формата файла", *fTitle, C_TEXT, m, 16 * g_s, cw * 0.7f);
         DrawStr(g, L"Сигнатуры и «магические числа» · база " + std::to_wstring(g_sigs.size()) + L" форматов",
                 *fSub, C_MUTED, m, 46 * g_s, cw);
+
+        // кнопка переключения темы (справа от заголовка)
+        {
+            RectF tr((float)g_rcBtnTheme.left, (float)g_rcBtnTheme.top,
+                     (float)(g_rcBtnTheme.right - g_rcBtnTheme.left),
+                     (float)(g_rcBtnTheme.bottom - g_rcBtnTheme.top));
+            Color tfill = g_hoverBtn == 4 ? C_ACCENT_SOFT : C_CARD;
+            RoundRect(g, tr, 9 * g_s, tfill, (g_hoverBtn == 4 ? C_ACCENT : C_BORDER), 1.0f * g_s);
+            std::wstring label = ThemeLabel();
+            float thh = MeasureH(g, label, *fBtn, tr.Width);
+            StringFormat sf; sf.SetAlignment(StringAlignmentCenter);
+            SolidBrush tb(C_TEXT);
+            g.DrawString(label.c_str(), (INT)label.size(), fBtn,
+                         RectF(tr.X, tr.Y + (tr.Height - thh) / 2 - 1, tr.Width, thh + 4), &sf, &tb);
+        }
 
         // зона перетаскивания
         RectF drop((float)g_rcDrop.left, (float)g_rcDrop.top,
@@ -1410,6 +1430,73 @@ static HWND g_dbWnd = nullptr, g_dbEdit = nullptr, g_dbList = nullptr;
 static HFONT g_uiFont = nullptr, g_monoFont = nullptr;
 static HBRUSH g_dbBgBrush = nullptr, g_fieldBrush = nullptr;
 
+// ─────────────── собственная отрисовка заголовка таблицы баз ───────────────
+// Заголовок ListView на Windows 11 плохо поддаётся теме (рисует белым текстом
+// или белым фоном). Красим его вручную через подкласс: фон и текст по палитре.
+static const wchar_t* g_dbHeads[] = { L"Сигнатура (hex)", L"Описание", L"Расширения", L"Смещение", L"Категория" };
+static int  g_dbWidths[] = { 200, 330, 170, 80, 150 };
+static int  g_dbColCount = 5;
+static bool g_headerSubclassed = false;
+static WNDPROC g_oldHeaderProc = nullptr;
+
+static LRESULT CALLBACK DbHeaderProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
+    switch (msg) {
+    case WM_ERASEBKGND:
+        return 1;                                  // фон рисуем в WM_PAINT
+    case WM_PAINT: {
+        PAINTSTRUCT ps;
+        HDC dc = BeginPaint(hwnd, &ps);
+        RECT rc; GetClientRect(hwnd, &rc);
+        Color bg  = g_dark ? Color(255, 35, 39, 48) : Color(255, 243, 245, 248);
+        Color txt = g_dark ? Color(255, 216, 219, 224) : Color(255, 60, 66, 78);
+        HBRUSH bb = CreateSolidBrush(RGB(bg.GetR(), bg.GetG(), bg.GetB()));
+        FillRect(dc, &rc, bb);
+        DeleteObject(bb);
+        int total = 0;
+        for (int i = 0; i < g_dbColCount; ++i) total += g_dbWidths[i];
+        if (total <= 0) total = 1;
+        HFONT oldf = (HFONT)SelectObject(dc, g_uiFont ? g_uiFont : GetStockObject(DEFAULT_GUI_FONT));
+        SetBkMode(dc, TRANSPARENT);
+        SetTextColor(dc, RGB(txt.GetR(), txt.GetG(), txt.GetB()));
+        int x = 0;
+        for (int i = 0; i < g_dbColCount; ++i) {
+            int cw = g_dbWidths[i];
+            if (x + cw > rc.right) cw = rc.right - x;     // не вылезать за край
+            RECT cr{ x, rc.top, x + cw, rc.bottom };
+            RECT tr{ x + 8, rc.top, x + cw - 4, rc.bottom };
+            DrawTextW(dc, g_dbHeads[i], -1, &tr, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+            if (i == 0 && cr.right < rc.right) {          // разделитель после первой колонки
+                SetBkMode(dc, OPAQUE);
+                HBRUSH lb = CreateSolidBrush(RGB(C_BORDER.GetR(), C_BORDER.GetG(), C_BORDER.GetB()));
+                RECT lr{ cr.right - 1, cr.top, cr.right, cr.bottom };
+                FillRect(dc, &lr, lb);
+                DeleteObject(lb);
+                SetBkMode(dc, TRANSPARENT);
+            }
+            x += cw;
+        }
+        SelectObject(dc, oldf);
+        EndPaint(hwnd, &ps);
+        return 0;
+    }
+    }
+    return DefSubclassProc(hwnd, msg, wp, lp);
+}
+
+static void EnsureHeaderSubclass(HWND list) {
+    if (!list) return;
+    HWND hdr = ListView_GetHeader(list);
+    if (!hdr) return;
+    if (!g_headerSubclassed) {
+        SetWindowSubclass(hdr, (SUBCLASSPROC)DbHeaderProc, 1, 0);
+        g_oldHeaderProc = (WNDPROC)GetWindowLongPtrW(hdr, GWLP_WNDPROC);
+        g_headerSubclassed = true;
+    }
+    // убираем системную тему, чтобы наш WM_PAINT был единственным отрисовщиком
+    SetWindowTheme(hdr, L"", nullptr);
+    InvalidateRect(hdr, nullptr, TRUE);
+}
+
 static void UpdateDbTheme() {
     if (g_dbBgBrush) { DeleteObject(g_dbBgBrush); g_dbBgBrush = nullptr; }
     if (g_fieldBrush) { DeleteObject(g_fieldBrush); g_fieldBrush = nullptr; }
@@ -1421,11 +1508,7 @@ static void UpdateDbTheme() {
         Color listText = g_dark ? C_MUTED : C_TEXT;
         ListView_SetTextColor(g_dbList, RGB(listText.GetR(), listText.GetG(), listText.GetB()));
         SetWindowTheme(g_dbList, g_dark ? L"DarkMode_Explorer" : L"Explorer", nullptr);
-        HWND hdr = ListView_GetHeader(g_dbList);
-        if (hdr) {
-            SetWindowTheme(hdr, g_dark ? L"DarkMode_Explorer" : L"Explorer", nullptr);
-            InvalidateRect(hdr, nullptr, TRUE);
-        }
+        EnsureHeaderSubclass(g_dbList);   // перекрашивает заголовок по палитре
         InvalidateRect(g_dbList, nullptr, TRUE);
     }
     if (g_dbEdit) {
@@ -1542,7 +1625,9 @@ static LRESULT CALLBACK DbProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             if (cd->dwDrawStage == CDDS_ITEMPREPAINT) {
                 FillRect(cd->hdc, &cd->rc, b);
                 DeleteObject(b);
-                SetTextColor(cd->hdc, RGB(C_TEXT.GetR(), C_TEXT.GetG(), C_TEXT.GetB()));
+                // мягкий светлый оттенок для читаемости на тёмном фоне (не чистый белый)
+                Color hdrText = g_dark ? Color(255, 216, 219, 224) : C_TEXT;
+                SetTextColor(cd->hdc, RGB(hdrText.GetR(), hdrText.GetG(), hdrText.GetB()));
                 SetBkColor(cd->hdc, RGB(C_CARD.GetR(), C_CARD.GetG(), C_CARD.GetB()));
                 return CDRF_NEWFONT;
             }
@@ -1638,6 +1723,37 @@ static void ApplyThemeMode(HWND hwnd) {
     UpdateTooltipTheme();
     if (g_dbWnd && IsWindow(g_dbWnd))
         SendMessageW(g_dbWnd, WM_THEMECHANGED, 0, 0);
+    InvalidateRect(hwnd, nullptr, TRUE);
+}
+
+// подпись кнопки переключения темы (справа от заголовка)
+static std::wstring ThemeLabel() {
+    if (g_themeMode == ThemeDark) return L"Тема: тёмная";
+    if (g_themeMode == ThemeLight) return L"Тема: светлая";
+    return L"Тема: системная";
+}
+
+// принудительно применить текущий режим темы (даже если цвет не изменился)
+static void ApplyThemeForce(HWND hwnd) {
+    bool dark = EffectiveDark();
+    g_dark = dark;
+    ApplyPalette(dark);
+    ApplyDarkFrame(hwnd, dark);
+    UpdateTooltipTheme();
+    UpdateDbTheme();
+    if (g_dbWnd && IsWindow(g_dbWnd))
+        SendMessageW(g_dbWnd, WM_THEMECHANGED, 0, 0);
+    InvalidateRect(hwnd, nullptr, TRUE);
+}
+
+// циклическое переключение темы: системная → светлая → тёмная → системная …
+static void CycleThemeButton(HWND hwnd) {
+    if (g_themeMode == ThemeAuto) g_themeMode = ThemeLight;
+    else if (g_themeMode == ThemeLight) g_themeMode = ThemeDark;
+    else g_themeMode = ThemeAuto;
+    SaveThemeMode();
+    UpdateThemeMenuChecks();      // сверить радиокнопки системного меню
+    ApplyThemeForce(hwnd);
     InvalidateRect(hwnd, nullptr, TRUE);
 }
 
@@ -1740,6 +1856,7 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
         else if (PtInRect(&g_rcBtnCopy, pt)) btn = 1;
         else if (PtInRect(&g_rcBtnDb, pt)) btn = 0;
         else if (g_helpAvailable && PtInRect(&g_rcBtnHelp, pt)) btn = 3;
+        else if (PtInRect(&g_rcBtnTheme, pt)) btn = 4;
         if (overDrop != g_hoverDrop || btn != g_hoverBtn) {
             g_hoverDrop = overDrop;
             g_hoverBtn = btn;
@@ -1755,7 +1872,8 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             POINT pt; GetCursorPos(&pt); ScreenToClient(hwnd, &pt);
             bool hand = PtInRect(&g_rcDrop, pt) || PtInRect(&g_rcBtnOpen, pt) ||
                         PtInRect(&g_rcBtnCopy, pt) || PtInRect(&g_rcBtnDb, pt) ||
-                        (g_helpAvailable && PtInRect(&g_rcBtnHelp, pt));
+                        (g_helpAvailable && PtInRect(&g_rcBtnHelp, pt)) ||
+                        PtInRect(&g_rcBtnTheme, pt);
             SetCursor(LoadCursorW(nullptr, hand ? IDC_HAND : IDC_ARROW));
             return TRUE;
         }
@@ -1776,6 +1894,8 @@ static LRESULT CALLBACK MainProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
             ShowDbWindow(hwnd);
         } else if (g_helpAvailable && PtInRect(&g_rcBtnHelp, pt)) {
             OpenHelp();
+        } else if (PtInRect(&g_rcBtnTheme, pt)) {
+            CycleThemeButton(hwnd);
         }
         return 0;
     }
